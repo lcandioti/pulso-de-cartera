@@ -3032,6 +3032,240 @@
                                     }
                                 ],
                      "limites":  "Este informe se generó cerca de las 10:50 de Argentina, después del horario previsto de las 9:30. Hoy es feriado en Argentina: no hay rueda local, y Merval y AL30D siguen con los cierres del viernes 20 leídos ayer en el historial de Rava (81.254,7 puntos y US$ 47,50); no hay precios nuevos de Globales en Nueva York al momento de escribir. Los datos de Brasil de hoy (Ibovespa 164.129, dólar R$ 6,006) son intradiarios de alrededor de las 10:30 según InfoMoney, no cierres; Money Times muestra una cifra contradictoria del Ibovespa (+0,94 % en el texto y caída en el titular), por eso usé InfoMoney. El Ibovespa y la PTAX del script son del jueves 19 porque la B3 cerró el viernes. Mayorista del viernes: Ámbito da $ 1.580 y el script $ 1.575,96. CCL: Ámbito da $ 1.790,39 (y $ 1.771,19 en otra nota), y el script registra $ 1.806,20 para el fin de semana, que no corresponde a una rueda formal. Blue: Ámbito $ 1.665, script $ 1.675. Reservas del viernes: una fuente da US$ 49.362 millones, sin confirmar en el BCRA. Las tasas DI citadas son del cierre del jueves 19. Futuros de EE. UU. y petróleo son cifras de la madrugada (Investing.com), con diferencias entre fuentes. No encontré noticias propias de NU ni de PAGS desde el viernes. No conozco todavía el resultado de la votación fiscal en Brasil. La licitación del Tesoro, la revisión del FMI, el Investor Day de Nu, la Fed, el IPC y los balances del cuarto trimestre no tienen fecha oficial confirmada."
+                 },
+                 {
+                     "fecha":  "2026-11-24",
+                     "cierre":  "2026-11-23",
+                     "generado":  "2026-11-24T10:30:00-03:00",
+                     "tono":  "Favorable",
+                     "titular":  "El rebote de Wall Street levantó a toda la cartera en Nueva York y la aprobación del ajuste fiscal en Brasil le saca presión al real, pero el riesgo país argentino sigue arriba de 1.000 en la reapertura local",
+                     "resumen":  "El lunes la cartera recuperó buena parte de la caída de la semana pasada: en Nueva York EWZ subió 2,5 %, PAGS 5,1 %, NU 4,7 % y GGAL 5,3 %, empujados por un S\u0026P 500 que ganó 4,7 % y un VIX que bajó de 35,9 a 26,6 (script). En Brasil el día fue peor: el Ibovespa cayó 0,95 % a 164.796 puntos y el dólar llegó a tocar R$ 6,006 antes de cerrar en R$ 5,926 (InfoMoney), por la duda sobre el plan fiscal. Esa duda se despejó a la noche: la Cámara aprobó el plan Moretti por 353 a 128 y rechazó todos los cambios, así que va a sanción (ICL Notícias/Folhapress), y esta mañana el dólar bajaba a la zona de R$ 5,87–5,89. Argentina vuelve a operar hoy con el riesgo país en 1.027–1.035 puntos, menos que los 1.070 del viernes pero todavía arriba de 1.000.",
+                     "puntos":  [
+                                    {
+                                        "titulo":  "Brasil sacó de encima su riesgo inmediato: el ajuste fiscal ya no tiene trabas en el Congreso",
+                                        "texto":  "Hecho: la Cámara aprobó el texto base del plan Moretti cerca de las 22:30 del lunes y rechazó todos los destaques; como no cambió respecto del Senado, va directo a sanción presidencial. El Gobierno estima su efecto en R$ 46.000 a 56.000 millones para 2027 (ICL Notícias/Folhapress). Esta mañana el dólar caía hasta R$ 5,8685 (Money Times) y las tasas DI bajaban en toda la curva (DI enero 2029 en 15,02 % contra 15,08 % del cierre, InfoMoney). Mi lectura: es la mejor noticia local para EWZ y PAGS desde hace semanas, porque baja la prima de riesgo que el mercado le cobraba al real. Lo que cambiaría la lectura: que el dólar vuelva arriba de R$ 6 aun con el plan aprobado, señal de que el mercado lo considera insuficiente."
+                                    },
+                                    {
+                                        "titulo":  "El rebote fue global y de riesgo, no una baja de tasas",
+                                        "texto":  "Hecho: el S\u0026P 500 subió 4,7 % a 7.237 puntos, su mejor día desde abril de 2025, tras la vuelta de Jensen Huang a Nvidia (Ámbito, script). Pero el Treasury a 2 años subió más de 7 puntos básicos a 4,69 % y el mercado descuenta un 97–98 % de probabilidad de una suba de la Fed el 9 de diciembre (CNBC, CME FedWatch). Interpreto que el alivio vino por menor aversión al riesgo, no por un costo de capital más bajo: eso favorece a NU, que se mueve como acción de crecimiento, pero deja a los emergentes expuestos si el PCE del miércoles sale alto. Corrijo lo dicho ayer: el mercado no dejó de descontar la suba de la Fed, la da casi por hecha."
+                                    },
+                                    {
+                                        "titulo":  "Argentina rebotó afuera, pero la duda sobre enero sigue intacta",
+                                        "texto":  "Hecho: con el mercado local cerrado por feriado, los ADR subieron hasta 6,2 % en Nueva York (GGAL +5,3 %, YPF +2,7 %) y el riesgo país bajó de 1.070 a 1.027 puntos según JP Morgan citado por Ámbito (1.035 en el script). El ETF ARGT subió 4,3 %, casi lo mismo que el S\u0026P 500 (script). Interpreto que el rebote fue arrastre global más que una mejora propia: no hubo anuncio de financiamiento para los vencimientos de unos US$ 4.400 millones del 9 de enero, y el BCRA no compró el viernes. Lo que cambiaría la lectura: un repo o una fuente concreta de dólares para enero, o compras sostenidas del BCRA con reservas en alza."
+                                    }
+                                ],
+                     "noche":  "Después del cierre del lunes: la Cámara de Diputados de Brasil aprobó el plan Moretti (353 a 128) y rechazó todos los destaques; la sesión terminó cerca de las 0:30 y el texto va a sanción. Petrobras presentó su plan 2027-2031 con unos US$ 120.000 millones de inversión y un dividendo extraordinario (Morgan Stanley lo calcula en US$ 2.630 millones; Money Times da otra cifra, ver límites). Esta mañana el dólar en Brasil abrió en R$ 5,9435 y luego bajó a R$ 5,87–5,89; el Ibovespa abrió estable en 164.834 puntos y las tasas DI bajaban (Money Times, InfoMoney). La confianza del consumidor de FGV cayó a 83,5, el menor nivel desde agosto de 2022. En EE. UU., la probabilidad de suba de la Fed en diciembre siguió en torno a 97 %. En Argentina el mercado reabre hoy tras el fin de semana largo. No encontré noticias propias de PAGS ni NU.",
+                     "activos":  [
+                                     {
+                                         "id":  "EWZ",
+                                         "pais":  "Brasil",
+                                         "nombre":  "EWZ",
+                                         "impacto":  "Favorable",
+                                         "que_paso":  "Cerró el lunes 23 en US$ 29,24 (+2,5 %; previo US$ 28,54, script). En reales, el Ibovespa cayó 0,95 % a 164.796 puntos (tercera baja seguida), con Petrobras -3,2 % y los bancos grandes cerca de -0,8 %; el dólar cerró en R$ 5,926 tras tocar R$ 6,006 (InfoMoney).",
+                                         "lectura":  "La divergencia se explica por el calendario: el viernes la B3 estuvo cerrada pero EWZ cayó 3,3 % en Nueva York, y el lunes recuperó. Medido desde el jueves, EWZ bajó 0,9 % y el Ibovespa 0,95 %, casi lo mismo. Interpreto que hoy el factor clave es local y positivo: el real se aprecia tras la aprobación fiscal.",
+                                         "vigilar":  "Si el dólar se sostiene debajo de R$ 5,90, la reacción a Petrobras y el PCE de EE. UU. del miércoles."
+                                     },
+                                     {
+                                         "id":  "PAGS",
+                                         "pais":  "Brasil",
+                                         "nombre":  "PagBank",
+                                         "impacto":  "Favorable",
+                                         "que_paso":  "Cerró en US$ 7,68 el lunes 23 (+5,1 %; previo US$ 7,31, script). Sin noticias propias; el último dato de la empresa es el balance del tercer trimestre y el dividendo adicional de US$ 0,26 por acción a pagar el 30 de diciembre.",
+                                         "lectura":  "Sin novedad propia: subió con el rebote general. Interpreto que la baja de las tasas DI de esta mañana es lo que más le importa, porque abarata su fondeo y mejora la valuación de su cartera de crédito.",
+                                         "vigilar":  "La curva DI en los próximos días y el tono del Copom del 8 y 9 de diciembre."
+                                     },
+                                     {
+                                         "id":  "NU",
+                                         "pais":  "Brasil",
+                                         "nombre":  "Nu Holdings",
+                                         "impacto":  "Favorable",
+                                         "que_paso":  "Cerró en US$ 11,80 el lunes 23 (+4,7 %; previo US$ 11,27, script), en línea con el S\u0026P 500 (+4,7 %). Sin noticias propias. La empresa confirmó su primer Investor Day para el 8 de diciembre en Nueva York.",
+                                         "lectura":  "Se movió casi exactamente como el mercado de EE. UU., lo que confirma que la semana pasada cayó por aversión al riesgo y no por un problema propio. Interpreto que el real más firme hoy suma un segundo apoyo.",
+                                         "vigilar":  "El PCE del miércoles, el VIX (hoy en 26,6) y las metas que presente en el Investor Day."
+                                     },
+                                     {
+                                         "id":  "MERVAL",
+                                         "pais":  "Argentina",
+                                         "nombre":  "Merval",
+                                         "impacto":  "Favorable",
+                                         "que_paso":  "Sin rueda local el lunes por feriado. Último cierre 81.254,7 puntos el viernes 20 (Rava). En Nueva York, GGAL cerró en US$ 26,62 (+5,3 %) e YPF en US$ 33,18 (+2,7 %); el ETF ARGT subió 4,3 % (script). Ámbito informó subas de ADR de hasta 6,2 %.",
+                                         "lectura":  "Los ADR anticipan una apertura local positiva hoy. Interpreto que es un rebote prestado de Wall Street: YPF subió menos que los bancos con el petróleo en baja (Brent -3,5 % a US$ 89,37).",
+                                         "vigilar":  "Si el Merval de hoy convalida la suba de los ADR y si el CCL acompaña o vuelve a subir."
+                                     },
+                                     {
+                                         "id":  "TC",
+                                         "pais":  "Argentina",
+                                         "nombre":  "Tipo de cambio",
+                                         "impacto":  "Adverso",
+                                         "que_paso":  "Sin rueda el lunes. Últimos valores del viernes 20: mayorista $ 1.580 (récord nominal; $ 1.575,96 en el script), CCL cerca de $ 1.794 con brecha arriba de 13 % y blue $ 1.675 (Ámbito). El BCRA no compró el viernes; en noviembre lleva unos US$ 344 millones y las reservas quedaron en US$ 49.362 millones (Ámbito).",
+                                         "lectura":  "Sin dato nuevo, la presión sigue: la brecha arriba de 13 % muestra demanda de cobertura. Interpreto que el mejor clima externo puede darle un respiro hoy, pero el tema de fondo es si el BCRA vuelve a comprar.",
+                                         "vigilar":  "El mayorista y el CCL de hoy, las compras del BCRA y el dato de reservas."
+                                     },
+                                     {
+                                         "id":  "BONOS",
+                                         "pais":  "Argentina",
+                                         "nombre":  "Bonos y riesgo país",
+                                         "impacto":  "Neutral",
+                                         "que_paso":  "El riesgo país bajó a 1.027 puntos según JP Morgan citado por Ámbito (1.035 en el script), desde 1.070 el viernes, con los Globales en suba en Nueva York sin cifras publicadas. AL30D sin rueda local: último cierre US$ 47,50 el viernes 20 (Rava).",
+                                         "lectura":  "Recuperó cerca de un tercio de la suba de la semana pasada, pero sigue arriba de 1.000. Interpreto que la mejora vino del clima global; mientras no aparezca la fuente de dólares para el 9 de enero, el mercado mantiene la prima. Una Fed que sube en diciembre tampoco ayuda a la deuda emergente.",
+                                         "vigilar":  "El AL30D de hoy, si el riesgo país perfora 1.000 y cualquier anuncio de repo, canje o fecha del Directorio del FMI."
+                                     }
+                                 ],
+                     "noticias":  [
+                                      {
+                                          "region":  "Brasil",
+                                          "activos":  "EWZ, PAGS, NU",
+                                          "impacto":  "Favorable",
+                                          "titulo":  "Diputados aprobó sin cambios el ajuste fiscal de Lula y el texto queda listo para sanción",
+                                          "lectura":  "Despeja el principal riesgo local que pesaba sobre el real; si se sostiene, ayuda a EWZ por conversión y a PAGS y NU por tasas más bajas.",
+                                          "medio":  "ICL Notícias (Folhapress)",
+                                          "url":  "https://iclnoticias.com.br/economia/camara-aprova-plano-moretti/"
+                                      },
+                                      {
+                                          "region":  "Global",
+                                          "activos":  "NU, EWZ, PAGS, Merval, bonos",
+                                          "impacto":  "Favorable",
+                                          "titulo":  "Wall Street tuvo su mejor día desde abril de 2025, pero el mercado da casi por segura una suba de la Fed",
+                                          "lectura":  "El rebote del riesgo explica la suba de toda la cartera en Nueva York; la tasa corta más alta es el límite de ese alivio para los emergentes.",
+                                          "medio":  "CNBC",
+                                          "url":  "https://www.cnbc.com/2026/11/23/treasury-yields-bonds-fed.html"
+                                      },
+                                      {
+                                          "region":  "Brasil",
+                                          "activos":  "EWZ",
+                                          "impacto":  "Adverso",
+                                          "titulo":  "El Ibovespa encadenó su tercera baja y el dólar superó R$ 6 por primera vez desde abril de 2025 antes de la votación",
+                                          "lectura":  "Es el punto de partida: el mercado brasileño pagó la incertidumbre fiscal antes de conocer el resultado, y las tasas DI ya bajaban al cierre.",
+                                          "medio":  "InfoMoney",
+                                          "url":  "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-23112026/"
+                                      },
+                                      {
+                                          "region":  "Argentina",
+                                          "activos":  "Merval, bonos, riesgo país",
+                                          "impacto":  "Favorable",
+                                          "titulo":  "Con la plaza local cerrada, los ADR rebotaron hasta 6 % y el riesgo país volvió a la zona de 1.030 puntos",
+                                          "lectura":  "Anticipa una apertura positiva hoy, aunque el movimiento acompañó a Wall Street y no respondió a una novedad argentina.",
+                                          "medio":  "Ámbito",
+                                          "url":  "https://www.ambito.com/finanzas/los-adrs-rebotan-68-y-los-bonos-suben-la-mejora-del-clima-internacional-n6348259"
+                                      },
+                                      {
+                                          "region":  "Brasil",
+                                          "activos":  "EWZ, PAGS, NU",
+                                          "impacto":  "Favorable",
+                                          "titulo":  "El real se fortalece esta mañana y las tasas DI bajan tras la aprobación fiscal",
+                                          "lectura":  "Es la primera reacción del mercado al ajuste: si el dólar se mantiene debajo de R$ 5,90, EWZ recupera por conversión.",
+                                          "medio":  "Money Times",
+                                          "url":  "https://www.moneytimes.com.br/tempo-real-24-11-2026-davs/"
+                                      },
+                                      {
+                                          "region":  "Brasil",
+                                          "activos":  "EWZ",
+                                          "impacto":  "Neutral",
+                                          "titulo":  "Petrobras presentó su plan quinquenal con más inversión y un dividendo extraordinario",
+                                          "lectura":  "Petrobras pesa mucho en EWZ y viene de caer cerca de 25 % en noviembre; la reacción de hoy al plan puede mover al ETF más que cualquier otra acción.",
+                                          "medio":  "InfoMoney",
+                                          "url":  "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-24112026/"
+                                      },
+                                      {
+                                          "region":  "Argentina",
+                                          "activos":  "Tipo de cambio, reservas",
+                                          "impacto":  "Adverso",
+                                          "titulo":  "El mercado cambiario reabre con el mayorista en récord, la brecha arriba de 13 % y el BCRA sin comprar",
+                                          "lectura":  "La rueda de hoy dirá si el fin de semana largo calmó la demanda de cobertura; sin compras del BCRA las reservas no crecen para enero.",
+                                          "medio":  "Ámbito",
+                                          "url":  "https://www.ambito.com/finanzas/dolar-el-mercado-vuelve-operar-el-feriado-y-todas-las-miradas-apuntan-la-brecha-cambiaria-n6348489"
+                                      },
+                                      {
+                                          "region":  "Argentina",
+                                          "activos":  "Bonos, reservas",
+                                          "impacto":  "Adverso",
+                                          "titulo":  "El Tesoro compra dólares al BCRA para pagar deuda, pero las reservas no se recuperan",
+                                          "lectura":  "Mejora la caja del Tesoro para enero sin sumar dólares al sector público en conjunto; por eso el riesgo país no cede del todo.",
+                                          "medio":  "La Política Online",
+                                          "url":  "https://www.lapoliticaonline.com/economia/caputo-empezo-a-comprar-dolares-al-bcra-para-pagar-la-deuda-pero-las-reservas-no-se-recuperan/"
+                                      }
+                                  ],
+                     "agenda":  [
+                                    {
+                                        "fecha":  "2026-11-24",
+                                        "evento":  "Reapertura del mercado argentino tras el feriado",
+                                        "activos":  "Merval, bonos, tipo de cambio",
+                                        "por_que":  "Primera rueda local con el riesgo país arriba de 1.000 y el CCL en máximos; mostrará si convalida el rebote de los ADR."
+                                    },
+                                    {
+                                        "fecha":  "2026-11-25",
+                                        "evento":  "PCE de octubre, revisión del PIB del tercer trimestre y pedidos de subsidio por desempleo en EE. UU.",
+                                        "activos":  "NU, EWZ, PAGS, bonos",
+                                        "por_que":  "Último dato fuerte de inflación antes de la Fed, que el mercado ya ve subiendo; el jueves 26 Wall Street cierra y el viernes 27 opera media rueda."
+                                    },
+                                    {
+                                        "fecha":  "2026-11-27",
+                                        "evento":  "Sanción presidencial del plan Moretti (fecha estimada)",
+                                        "activos":  "EWZ, PAGS, NU",
+                                        "por_que":  "Cierra el trámite del ajuste fiscal; los vetos parciales, si los hay, podrían cambiar el efecto estimado."
+                                    },
+                                    {
+                                        "fecha":  "2026-11-30",
+                                        "evento":  "Licitación del Tesoro argentino de fin de mes (fecha estimada)",
+                                        "activos":  "Tipo de cambio, bonos, Merval",
+                                        "por_que":  "Mide cuántos pesos renueva el mercado y a qué tasa con la brecha en alza."
+                                    },
+                                    {
+                                        "fecha":  "2026-12-01",
+                                        "evento":  "Tercera revisión del FMI y desembolso de unos US$ 870 millones (fecha estimada dentro de diciembre)",
+                                        "activos":  "Bonos, reservas, riesgo país",
+                                        "por_que":  "Es parte de los dólares contados para enero; un atraso agrandaría el faltante."
+                                    },
+                                    {
+                                        "fecha":  "2026-12-08",
+                                        "evento":  "Investor Day de Nu Holdings en Nueva York",
+                                        "activos":  "NU",
+                                        "por_que":  "Confirmado por la empresa; puede dar metas de mediano plazo sobre crecimiento, crédito y mora."
+                                    },
+                                    {
+                                        "fecha":  "2026-12-08",
+                                        "evento":  "Última reunión del Copom del año (8 y 9 de diciembre)",
+                                        "activos":  "EWZ, PAGS, NU",
+                                        "por_que":  "Selic hoy en 13,75 %; con la inflación esperada en alza el mensaje puede endurecerse, aunque el ajuste fiscal aprobado le da algo de margen."
+                                    },
+                                    {
+                                        "fecha":  "2026-12-09",
+                                        "evento":  "Decisión de la Fed de diciembre (fecha estimada)",
+                                        "activos":  "EWZ, PAGS, NU, bonos",
+                                        "por_que":  "El mercado descuenta cerca de 97 % de probabilidad de una suba de 25 puntos básicos; lo que importe será la guía para 2027."
+                                    },
+                                    {
+                                        "fecha":  "2026-12-15",
+                                        "evento":  "IPC de noviembre (INDEC) (fecha estimada)",
+                                        "activos":  "Merval, bonos, tipo de cambio",
+                                        "por_que":  "Con el dólar en máximos, dirá si empieza a pasar a precios."
+                                    },
+                                    {
+                                        "fecha":  "2026-12-30",
+                                        "evento":  "Pago del dividendo adicional de PagBank (US$ 0,26 por acción)",
+                                        "activos":  "PAGS",
+                                        "por_que":  "Confirmado por la empresa con el balance del tercer trimestre."
+                                    },
+                                    {
+                                        "fecha":  "2027-01-09",
+                                        "evento":  "Vencimiento de Globales y Bonares, unos US$ 4.400 millones (el AL30 paga el 11 de enero según Rava)",
+                                        "activos":  "AL30D, Globales, riesgo país",
+                                        "por_que":  "Primer pago grande de 2027; el mercado quiere ver con qué dólares se paga."
+                                    },
+                                    {
+                                        "fecha":  "2027-02-25",
+                                        "evento":  "Balance del cuarto trimestre de Nu Holdings (fecha estimada)",
+                                        "activos":  "NU",
+                                        "por_que":  "Mostrará si la mora sigue subiendo."
+                                    },
+                                    {
+                                        "fecha":  "2027-02-26",
+                                        "evento":  "Balance del cuarto trimestre de PagBank (fecha estimada)",
+                                        "activos":  "PAGS",
+                                        "por_que":  "Primer control de la nueva guía y de la recompra."
+                                    }
+                                ],
+                     "limites":  "Este informe se generó cerca de las 10:30 de Argentina, después del horario previsto de las 9:30. Merval y AL30D siguen con los cierres del viernes 20 (Rava) porque el lunes fue feriado y la rueda de hoy todavía no cerró; no reescribí esos valores. Riesgo país del lunes: Ámbito da 1.027 (JP Morgan) y el script 1.035; otra nota menciona un mínimo intradiario de 1.015. Dólar en Brasil al cierre del lunes: InfoMoney da R$ 5,926 (comercial) y el script R$ 5,9708, que parece tomado a otra hora o de otra referencia. Los datos de esta mañana en Brasil (dólar R$ 5,87–5,94, Ibovespa 164.834) son intradiarios, no cierres, y difieren entre Money Times e InfoMoney según la hora. Dividendo extraordinario de Petrobras: InfoMoney cita a Morgan Stanley con US$ 2.630 millones y un titular de Money Times menciona US$ 15.600 millones; no pude resolver la diferencia. No encontré cifras de precios de los Globales ni el discurso de John Williams de la Fed. El informe de ayer dijo que el mercado había dejado de descontar una suba de la Fed en diciembre; según CME FedWatch citado por CNBC, la probabilidad es de 97–98 %, así que corrijo esa afirmación. Mayorista del viernes: Ámbito $ 1.580 y script $ 1.575,96; CCL: Ámbito cerca de $ 1.794 y script $ 1.806,20 (sin rueda formal). No encontré noticias propias de NU ni de PAGS. La sanción del plan Moretti, la licitación del Tesoro, la revisión del FMI, la Fed, el IPC y los balances del cuarto trimestre no tienen fecha oficial confirmada."
                  }
              ]
 }
