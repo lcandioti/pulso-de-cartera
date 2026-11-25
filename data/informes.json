@@ -3266,6 +3266,216 @@
                                     }
                                 ],
                      "limites":  "Este informe se generó cerca de las 10:30 de Argentina, después del horario previsto de las 9:30. Merval y AL30D siguen con los cierres del viernes 20 (Rava) porque el lunes fue feriado y la rueda de hoy todavía no cerró; no reescribí esos valores. Riesgo país del lunes: Ámbito da 1.027 (JP Morgan) y el script 1.035; otra nota menciona un mínimo intradiario de 1.015. Dólar en Brasil al cierre del lunes: InfoMoney da R$ 5,926 (comercial) y el script R$ 5,9708, que parece tomado a otra hora o de otra referencia. Los datos de esta mañana en Brasil (dólar R$ 5,87–5,94, Ibovespa 164.834) son intradiarios, no cierres, y difieren entre Money Times e InfoMoney según la hora. Dividendo extraordinario de Petrobras: InfoMoney cita a Morgan Stanley con US$ 2.630 millones y un titular de Money Times menciona US$ 15.600 millones; no pude resolver la diferencia. No encontré cifras de precios de los Globales ni el discurso de John Williams de la Fed. El informe de ayer dijo que el mercado había dejado de descontar una suba de la Fed en diciembre; según CME FedWatch citado por CNBC, la probabilidad es de 97–98 %, así que corrijo esa afirmación. Mayorista del viernes: Ámbito $ 1.580 y script $ 1.575,96; CCL: Ámbito cerca de $ 1.794 y script $ 1.806,20 (sin rueda formal). No encontré noticias propias de NU ni de PAGS. La sanción del plan Moretti, la licitación del Tesoro, la revisión del FMI, la Fed, el IPC y los balances del cuarto trimestre no tienen fecha oficial confirmada."
+                 },
+                 {
+                     "fecha":  "2026-11-25",
+                     "cierre":  "2026-11-24",
+                     "generado":  "2026-11-25T15:15:00-03:00",
+                     "tono":  "Adverso",
+                     "titular":  "Argentina volvió del feriado pagando su propio riesgo: el riesgo país saltó a 1.094 y hoy pasa 1.120, mientras Brasil se sostiene gracias a un real más firme por el ajuste fiscal",
+                     "resumen":  "El martes la cartera se partió en dos. En Argentina, la reapertura no convalidó el rebote de los ADR del lunes: el riesgo país subió de 1.035 a 1.094 puntos, los Globales cayeron hasta 3 %, GGAL perdió 3,6 % e YPF 4,4 % en Nueva York, y el Merval quedó plano en 81.261 puntos (script, El Cronista). En Brasil el Ibovespa bajó 0,43 %, pero el real se apreció y EWZ cerró en suba de 0,2 %; NU ganó 0,5 % y PAGS cayó 2,1 % sin noticia propia (script, Money Times). Esta mañana el cuadro empeoró afuera: la inflación PCE de EE. UU. salió por encima de lo esperado, la Casa Blanca anunció nuevos aranceles y el Nasdaq caía cerca de 4 %; en ese contexto el riesgo país argentino trepaba a 1.128 y el Merval caía 2,4 %, mientras el Ibovespa subía con el dólar en zona de R$ 5,85 (intradiario, La Nación e InfoMoney).",
+                     "puntos":  [
+                                    {
+                                        "titulo":  "El problema argentino ya no es solo el clima global",
+                                        "texto":  "Hecho: el lunes, con la plaza cerrada, el riesgo país había bajado a 1.035 junto con Wall Street; el martes subió 59 puntos a 1.094, su máximo desde septiembre de 2025, aunque el S\u0026P 500 cayó apenas 0,5 % y el Dow subió 0,9 % (script, El Cronista, Kotak). El ETF ARGT bajó 1,6 %, pero GGAL e YPF cayeron más del doble. Mi lectura: el mercado volvió a cobrar la duda sobre cómo se pagan los vencimientos de enero; Analytica estima que faltan unos US$ 2.000 millones (citado por La Nación). El mecanismo es directo: sin una fuente de dólares, la tasa implícita de los bonos sube (El Cronista cita una TIR cercana a 16 %) y eso encarece el capital de toda la economía. Lo que cambiaría la lectura: un repo, un canje o compras sostenidas del BCRA."
+                                    },
+                                    {
+                                        "titulo":  "Brasil se diferencia por el real, no por la bolsa",
+                                        "texto":  "Hecho: el Ibovespa cayó 0,43 % a 164.090 puntos, arrastrado por Vale y Petrobras, pero el dólar bajó a R$ 5,9107 en el contado (Money Times) y la PTAX pasó de 5,9708 a 5,8573 (script). Por eso EWZ, que cotiza en dólares, subió 0,2 %. Esta mañana el real seguía apreciándose hacia R$ 5,85 y el Ibovespa subía más de 1 % pese al derrumbe tecnológico en Nueva York (InfoMoney, intradiario). Interpreto que el mercado está bajando la prima de riesgo fiscal tras la aprobación del plan Moretti y la versión de una segunda medida sobre gastos obligatorios. Ojo: el ministro Moretti dijo hoy que esa PEC todavía no existe; si el mercado se desilusiona, el real puede devolver lo ganado."
+                                    },
+                                    {
+                                        "titulo":  "Afuera, el mercado descuenta una Fed más dura y aranceles nuevos",
+                                        "texto":  "Hecho: el PCE núcleo de octubre subió 3,3 % anual contra 3,2 % esperado; la Casa Blanca anunció aranceles de hasta 15 % a 35 % para varios socios y, según Reuters citado por InfoMoney, propuso tasas más altas a importaciones brasileñas, incluidos aviones (Embraer caía cerca de 7 %). El mercado ya descontaba una suba de 25 puntos básicos de la Fed el 8 y 9 de diciembre (FXStreet, Kotak). Mi lectura: un dato de inflación alto confirma esa suba y mantiene alto el costo del dólar para los emergentes, lo que pega más a los bonos argentinos y a acciones de crecimiento como NU. Lo que cambiaría la lectura: que el Treasury a 10 años (4,90 % el martes) baje con fuerza por búsqueda de refugio."
+                                    }
+                                ],
+                     "noche":  "Después del cierre del martes y hasta el mediodía de hoy: en EE. UU. el PCE núcleo de octubre salió en 3,3 % (esperado 3,2 %) y la Casa Blanca anunció una nueva tanda de aranceles; el Nasdaq caía más de 4 % y el S\u0026P 500 cerca de 3 % en la primera media hora (FXStreet). En Argentina, el riesgo país arrancó en 1.128 puntos, el mayorista marcaba un récord de $ 1.610,79, el blue $ 1.740 y el Merval caía 2,4 % (La Nación, valores intradiarios); el CCL, en cambio, bajaba a $ 1.756. En Brasil, Santander bajó la recomendación de Petrobras a neutral, Embraer caía cerca de 7 % por los aranceles y el dólar bajaba a R$ 5,84–5,85 con el Ibovespa en alza de 1,2–1,3 % (InfoMoney, intradiario). No encontré noticias propias de PAGS ni NU.",
+                     "activos":  [
+                                     {
+                                         "id":  "EWZ",
+                                         "pais":  "Brasil",
+                                         "nombre":  "EWZ",
+                                         "impacto":  "Neutral",
+                                         "que_paso":  "Cerró el martes 24 en US$ 29,30 (+0,2 %; previo US$ 29,24, script). En reales, el Ibovespa cayó 0,43 % a 164.090 puntos por Vale y Petrobras, que bajó más de 1,8 % tras su plan 2027-2031 (Money Times). El dólar cerró en R$ 5,9107 en el contado (Money Times).",
+                                         "lectura":  "La diferencia entre EWZ y el Ibovespa la explica el real: la acción brasileña cayó en reales pero subió medida en dólares. Interpreto que hoy el apoyo sigue siendo cambiario y fiscal, en un día en que el resto de los emergentes sufre.",
+                                         "vigilar":  "Si el real se sostiene en R$ 5,85 con Wall Street en baja, la respuesta oficial a los aranceles de EE. UU. y la definición de la PEC de gastos obligatorios."
+                                     },
+                                     {
+                                         "id":  "PAGS",
+                                         "pais":  "Brasil",
+                                         "nombre":  "PagBank",
+                                         "impacto":  "Adverso",
+                                         "que_paso":  "Cerró en US$ 7,52 el martes 24 (-2,1 %; previo US$ 7,68, script). Sin noticias propias. Lo último relevante sigue siendo el balance del tercer trimestre, con recorte de la guía de crecimiento de la ganancia bruta, y el dividendo de US$ 0,26 por acción.",
+                                         "lectura":  "Cayó con el real en alza, así que no fue un tema cambiario. Interpreto que devolvió parte de la suba de 5,1 % del lunes, en un día de toma de ganancias en acciones de crecimiento. No le encuentro una causa propia.",
+                                         "vigilar":  "La curva de tasas DI (abarata o encarece su fondeo) y el Copom del 8 y 9 de diciembre."
+                                     },
+                                     {
+                                         "id":  "NU",
+                                         "pais":  "Brasil",
+                                         "nombre":  "Nu Holdings",
+                                         "impacto":  "Neutral",
+                                         "que_paso":  "Cerró en US$ 11,86 el martes 24 (+0,5 %; previo US$ 11,80, script), mejor que el S\u0026P 500 (-0,5 %) y que el Nasdaq (-1,5 %). Sin noticias propias.",
+                                         "lectura":  "Se separó de la venta tecnológica del martes, apoyada en el real. Interpreto que hoy queda más expuesta: un PCE alto y un Nasdaq en caída fuerte suelen golpear a las acciones de crecimiento con valuación exigente.",
+                                         "vigilar":  "El cierre de hoy frente al Nasdaq, el VIX (26,4 el martes) y las metas que presente en el Investor Day del 8 de diciembre."
+                                     },
+                                     {
+                                         "id":  "MERVAL",
+                                         "pais":  "Argentina",
+                                         "nombre":  "Merval",
+                                         "impacto":  "Adverso",
+                                         "que_paso":  "Cerró el martes 24 en 81.261,1 puntos, prácticamente igual que el viernes 20 (81.254,7, Rava). En Nueva York, GGAL bajó 3,6 % a US$ 25,66, YPF 4,4 % a US$ 31,71 y el ETF ARGT 1,6 % (script). Hoy el Merval caía 2,4 % a 79.343 puntos según La Nación y Rava lo mostraba en 79.033 (-2,7 %) a las 14:51 (intradiario).",
+                                         "lectura":  "El martes el índice en pesos quedó plano porque el dólar subió, pero en dólares los ADR perdieron todo el rebote del lunes. Interpreto que los bancos, más sensibles a la tasa y al riesgo soberano, son los que más sufren.",
+                                         "vigilar":  "El cierre de hoy, si los bancos siguen liderando la baja y el comportamiento de YPF con el Brent en US$ 91,40."
+                                     },
+                                     {
+                                         "id":  "TC",
+                                         "pais":  "Argentina",
+                                         "nombre":  "Tipo de cambio",
+                                         "impacto":  "Adverso",
+                                         "que_paso":  "El mayorista cerró el martes en $ 1.592 (script; $ 1.593 según Cholila Online y El Sol), récord nominal, con suba de 1 %. Hoy marcaba $ 1.610,79 y el blue $ 1.740 (La Nación, intradiario). El BCRA no compró por segunda rueda seguida; en noviembre lleva unos US$ 344 millones y las reservas brutas bajaron US$ 618 millones a US$ 48.744 millones, sobre todo por la caída del oro (Cholila Online, El Sol).",
+                                         "lectura":  "El oficial sube pero sigue lejos del techo de la banda ($ 1.982,89 según La Nación). Interpreto que el dato clave es que el BCRA dejó de comprar justo cuando el mercado mira las reservas para enero; el CCL a la baja hoy sugiere que la presión está más en el oficial que en la cobertura.",
+                                         "vigilar":  "Si el BCRA vuelve a comprar, el dato de reservas y la licitación del Tesoro de fin de mes."
+                                     },
+                                     {
+                                         "id":  "BONOS",
+                                         "pais":  "Argentina",
+                                         "nombre":  "Bonos y riesgo país",
+                                         "impacto":  "Adverso",
+                                         "que_paso":  "El riesgo país subió de 1.035 a 1.094 puntos (script; El Cronista también da 1.094, con máximo de 1.108). Los Globales cayeron entre 1,9 % y 3 % (GD35 -2,99 %, GD30 -2,25 %, El Cronista). AL30D cerró en US$ 47,55 contra US$ 47,50 del viernes (Rava). Hoy el riesgo país arrancaba en 1.128 (La Nación).",
+                                         "lectura":  "La caída se concentró en los Globales, que operan afuera; el AL30D local casi no se movió. Interpreto que los inversores externos son los que están saliendo. El rango que mencionan analistas (950–1.150 hasta el pago de enero, El Cronista) ya está en su parte alta.",
+                                         "vigilar":  "Si el riesgo país supera 1.150, cualquier anuncio de financiamiento para el 9 de enero y la fecha de la revisión del FMI."
+                                     }
+                                 ],
+                     "noticias":  [
+                                      {
+                                          "region":  "Argentina",
+                                          "activos":  "Bonos, riesgo país, Merval",
+                                          "impacto":  "Adverso",
+                                          "titulo":  "En la reapertura, los Globales cayeron hasta 3 % y el riesgo país llegó a su nivel más alto en más de un año",
+                                          "lectura":  "El rebote del lunes en Nueva York no se sostuvo: el mercado volvió a poner el foco en los vencimientos de enero y en las reservas.",
+                                          "medio":  "El Cronista",
+                                          "url":  "https://www.cronista.com/finanzas-mercados/dolar-bonos-y-riesgo-pais-vuelven-al-centro-de-la-escena-tras-el-feriado-y-con-wall-street-mas-optimista/"
+                                      },
+                                      {
+                                          "region":  "Argentina",
+                                          "activos":  "Riesgo país, tipo de cambio, Merval",
+                                          "impacto":  "Adverso",
+                                          "titulo":  "Hoy el riesgo país pasa los 1.100 puntos y el dólar oficial y el blue marcan récords nominales",
+                                          "lectura":  "Suma el castigo global del día a la duda local; analistas citados estiman un faltante de unos US$ 2.000 millones para pagar en enero.",
+                                          "medio":  "La Nación",
+                                          "url":  "https://www.lanacion.com.ar/economia/dolar/el-riesgo-pais-supera-los-1100-puntos-y-el-dolar-quiebra-su-record-nominal-nid25112026/"
+                                      },
+                                      {
+                                          "region":  "Global",
+                                          "activos":  "NU, EWZ, PAGS, bonos",
+                                          "impacto":  "Adverso",
+                                          "titulo":  "Inflación PCE por encima de lo esperado y nueva tanda de aranceles hunden al Nasdaq",
+                                          "lectura":  "Confirma la suba de la Fed de diciembre y endurece el costo del dólar para emergentes; NU y la deuda argentina son lo más expuesto de la cartera.",
+                                          "medio":  "FXStreet",
+                                          "url":  "https://www.fxstreet.com/news/us-stocks-crater-again-on-wednesday-on-hot-inflation-new-trump-tariffs-202611251543"
+                                      },
+                                      {
+                                          "region":  "Brasil",
+                                          "activos":  "EWZ, PAGS, NU",
+                                          "impacto":  "Favorable",
+                                          "titulo":  "La bolsa brasileña sube y el real se aprecia pese a los aranceles, con la agenda fiscal como sostén",
+                                          "lectura":  "Muestra que Brasil hoy se diferencia de Argentina por menor prima fiscal; el riesgo es que la PEC de gastos que el mercado espera no se concrete, como sugirió Moretti.",
+                                          "medio":  "InfoMoney",
+                                          "url":  "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-25112026/"
+                                      },
+                                      {
+                                          "region":  "Brasil",
+                                          "activos":  "EWZ",
+                                          "impacto":  "Neutral",
+                                          "titulo":  "El Ibovespa cerró en baja por Vale y Petrobras, pero el dólar retrocedió a R$ 5,91",
+                                          "lectura":  "Explica por qué EWZ subió en dólares aun con la bolsa en baja: la apreciación del real compensó.",
+                                          "medio":  "Money Times",
+                                          "url":  "https://www.moneytimes.com.br/tempo-real-24-11-2026-davs/"
+                                      },
+                                      {
+                                          "region":  "Global",
+                                          "activos":  "NU, PAGS, EWZ",
+                                          "impacto":  "Neutral",
+                                          "titulo":  "Wall Street cerró mixto el martes: el Dow superó 50.000 puntos y los semiconductores se desplomaron",
+                                          "lectura":  "La venta fue sectorial, no general; por eso NU pudo subir y Argentina cayó por motivos propios.",
+                                          "medio":  "Kotak Neo",
+                                          "url":  "https://www.kotakneo.com/news/global-markets/wall-street-falls-as-ai-selloff-hits-nasdaq-and-sp-500-while-dow-jones-rises-423-points/"
+                                      }
+                                  ],
+                     "agenda":  [
+                                    {
+                                        "fecha":  "2026-11-26",
+                                        "evento":  "Feriado de Acción de Gracias en EE. UU. (Wall Street cerrado; el viernes 27 opera media rueda)",
+                                        "activos":  "EWZ, PAGS, NU, ADR, Globales",
+                                        "por_que":  "Con poco volumen en Nueva York, los precios locales pueden moverse más de lo normal."
+                                    },
+                                    {
+                                        "fecha":  "2026-11-30",
+                                        "evento":  "Licitación del Tesoro argentino de fin de mes (fecha estimada)",
+                                        "activos":  "Tipo de cambio, bonos, Merval",
+                                        "por_que":  "Mide cuántos pesos renueva el mercado y a qué tasa con el dólar en récord."
+                                    },
+                                    {
+                                        "fecha":  "2026-11-30",
+                                        "evento":  "Encuesta Focus del Banco Central de Brasil (fecha estimada)",
+                                        "activos":  "EWZ, PAGS, NU",
+                                        "por_que":  "Muestra si las expectativas de inflación siguen subiendo antes del Copom."
+                                    },
+                                    {
+                                        "fecha":  "2026-12-01",
+                                        "evento":  "Tercera revisión del FMI y desembolso de unos US$ 870 millones (fecha estimada dentro de diciembre)",
+                                        "activos":  "Bonos, reservas, riesgo país",
+                                        "por_que":  "Es parte de los dólares contados para enero; un atraso agrandaría el faltante."
+                                    },
+                                    {
+                                        "fecha":  "2026-12-08",
+                                        "evento":  "Investor Day de Nu Holdings en Nueva York",
+                                        "activos":  "NU",
+                                        "por_que":  "Confirmado por la empresa; puede dar metas de mediano plazo sobre crecimiento, crédito y mora."
+                                    },
+                                    {
+                                        "fecha":  "2026-12-08",
+                                        "evento":  "Última reunión del Copom del año (8 y 9 de diciembre)",
+                                        "activos":  "EWZ, PAGS, NU",
+                                        "por_que":  "Selic hoy en 13,75 %; el ajuste fiscal y el real más firme le dan margen, pero la inflación esperada sigue en alza."
+                                    },
+                                    {
+                                        "fecha":  "2026-12-09",
+                                        "evento":  "Decisión de la Fed de diciembre (8 y 9 de diciembre; fecha estimada)",
+                                        "activos":  "EWZ, PAGS, NU, bonos",
+                                        "por_que":  "El mercado descuenta una suba de 25 puntos básicos; tras el PCE de hoy, importará la guía para 2027."
+                                    },
+                                    {
+                                        "fecha":  "2026-12-15",
+                                        "evento":  "IPC de noviembre (INDEC) (fecha estimada)",
+                                        "activos":  "Merval, bonos, tipo de cambio",
+                                        "por_que":  "Con el dólar en récord nominal, dirá si empieza a pasar a precios."
+                                    },
+                                    {
+                                        "fecha":  "2026-12-30",
+                                        "evento":  "Pago del dividendo adicional de PagBank (US$ 0,26 por acción)",
+                                        "activos":  "PAGS",
+                                        "por_que":  "Confirmado por la empresa con el balance del tercer trimestre."
+                                    },
+                                    {
+                                        "fecha":  "2027-01-09",
+                                        "evento":  "Vencimiento de Globales y Bonares, unos US$ 4.400 millones (el AL30 paga el 11 de enero según Rava)",
+                                        "activos":  "AL30D, Globales, riesgo país",
+                                        "por_que":  "Primer pago grande de 2027; el mercado quiere ver con qué dólares se paga."
+                                    },
+                                    {
+                                        "fecha":  "2027-02-25",
+                                        "evento":  "Balance del cuarto trimestre de Nu Holdings (fecha estimada)",
+                                        "activos":  "NU",
+                                        "por_que":  "Mostrará si la mora sigue subiendo."
+                                    },
+                                    {
+                                        "fecha":  "2027-02-26",
+                                        "evento":  "Balance del cuarto trimestre de PagBank (fecha estimada)",
+                                        "activos":  "PAGS",
+                                        "por_que":  "Primer control de la guía recortada y de la recompra."
+                                    }
+                                ],
+                     "limites":  "Este informe se generó cerca de las 15:15 de Argentina, bastante después del horario previsto de las 9:30; por eso incluye datos intradiarios de hoy, que no son cierres y pueden cambiar. Merval del martes: Rava da 81.261,1 (+0,01 %) y El Cronista 81.237,98 (+0,81 %); usé Rava. Dólar en Brasil del martes: Money Times da R$ 5,9107 (contado) y el script R$ 5,8573, que coincide con la PTAX del día; los porcentajes del real en el texto usan cada fuente por separado. El Ibovespa del martes tiene otra versión (164.762, -0,02 %, Misto Brasil); usé 164.090 (script y Money Times). CCL y blue del script ($ 1.806,20 y $ 1.675) no cambiaron respecto del lunes y parecen desactualizados; Cholila Online da CCL $ 1.793 y blue $ 1.700 para el martes. Los datos del BCRA (sin compras, reservas en US$ 48.744 millones) salen de Cholila Online y El Sol Noticias, no los verifiqué en el BCRA; una nota de Ámbito con otras cifras parecía mezclar fechas y la descarté. Sanción del plan Moretti: Money Times indicó que ya fue sancionado, no lo confirmé en una fuente oficial y lo saqué de la agenda. No pude verificar las tasas DI de hoy ni el detalle de los aranceles de EE. UU. sobre Brasil (InfoMoney cita a Reuters; la fuente leída tuvo partes incompletas). FXStreet no aclara si las caídas de más de 2 % en los Treasuries se refieren a precios o rendimientos. No encontré noticias propias de PAGS ni NU. La licitación del Tesoro, la revisión del FMI, la Fed, el Focus, el IPC y los balances del cuarto trimestre no tienen fecha oficial confirmada."
                  }
              ]
 }
