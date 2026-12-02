@@ -3932,6 +3932,207 @@
                                     }
                                 ],
                      "limites":  "Este informe se generó cerca de las 23:40 del lunes 30, muy después del horario previsto de las 9:30; por eso incluye la rueda completa de hoy, que el tablero todavía no muestra porque el script excluye la fecha del día. Las cifras del lunes salen de medios, no del script. Riesgo país de hoy: Infobae da 993 (+33) y otros medios 985 (+25); usé Infobae. Merval del viernes 27: lo tomé de El Cronista (83.719), no de Rava; el de hoy (85.708) es de Infobae. AL30D: no encontré cierre publicado del viernes 27 ni de hoy, por eso el tablero lo muestra al jueves 26. Dólar en Brasil hoy: OReporter da R$ 5,5680 (+0,95 %) y Rio Times R$ 5,5725 (+0,25 %); usé OReporter, coherente con el cierre del viernes. No encontré los cierres de hoy de EWZ ni de PAGS; el de NU sale de una página de cotización (Investing.com). Un supuesto precio objetivo de Bank of America para NU con fecha de hoy apareció solo en una página de cotizaciones y lo dejé afuera; tampoco verifiqué rumores sobre negociaciones de NU con Monzo. Las tasas DI por vencimiento no las verifiqué en números. El superávit primario de octubre aparece como R$ 49.100 millones (sector público consolidado) y R$ 52.300 millones (gobierno central): son medidas distintas. No verifiqué la licitación del Tesoro de fin de mes más allá de que renovó 105 % según Ámbito. Las fechas del FMI, la Fed, el payroll, el PIB de Brasil, el IPC, la asunción del gobierno brasileño y los balances del cuarto trimestre no están confirmadas oficialmente."
+                 },
+                 {
+                     "fecha":  "2026-12-01",
+                     "cierre":  "2026-11-30",
+                     "generado":  "2026-12-01T22:20:00-03:00",
+                     "tono":  "Adverso",
+                     "titular":  "Diciembre arrancó cobrando la cuenta del rally: Trabuco no trajo medidas, el Treasury pasó 5 % y la Bolsa brasileña perdió 2 %, mientras Argentina cayó en acciones y solo sus bonos resistieron",
+                     "resumen":  "El lunes 30, último cierre que muestra el tablero, terminó bien para la cartera: PAGS subió 5,6 % a US$ 8,73, EWZ 0,5 % a US$ 33,27 y NU 0,5 % a US$ 12,97, y en Argentina el Merval ganó 2,4 % a 85.708 con GGAL e YPF arriba de 4 % en Nueva York, aunque el riesgo país subió de 960 a 985 (script). Hoy martes el cuadro se dio vuelta: el Ibovespa cayó 2,08 % a 174.631 y el dólar subió a R$ 5,587 después de un discurso de Trabuco sin medidas concretas, con el Treasury a 10 años arriba de 5 % (Exame, InfoMoney). En Argentina el Merval cedió 2,1 % a 83.941 y el mayorista marcó otro récord en $ 1.617, pero el riesgo país, que tocó 1.022 por la mañana, terminó en 968 (Infobae). Mi lectura: el mercado pasó de comprar el nombre de Trabuco a pedirle medidas, y el costo del dólar global volvió a subir justo cuando la región necesitaba alivio.",
+                     "puntos":  [
+                                    {
+                                        "titulo":  "Brasil: del efecto Trabuco a la toma de ganancias",
+                                        "texto":  "Hecho: en su primer discurso como futuro ministro, ante la Febraban, Trabuco prometió cumplir las metas fiscales y contener el gasto, pero no dio nombres del equipo, medidas ni plazos (Exame, Terra). El Ibovespa cayó 2,08 % con 67 de 76 acciones en baja y los grandes bancos privados perdiendo más de 3 %; los DI cortaron seis bajas seguidas y el de enero de 2028 subió de 13,561 % a 13,620 % (Exame, InfoMoney). Mi lectura: después de un noviembre de +6 % y una baja de más de un punto en las tasas largas en una semana, el mercado había descontado mucho con poca información, y hoy ajustó. InfoMoney atribuye la suba de tasas sobre todo al exterior, no al discurso. Lo que cambiaría la lectura: el anuncio del equipo económico o de un recorte concreto de gastos obligatorios."
+                                    },
+                                    {
+                                        "titulo":  "Afuera: el Treasury a 10 años superó 5 % y el petróleo saltó",
+                                        "texto":  "Hecho: con vacantes laborales (JOLTS) por encima de lo esperado y el ISM manufacturero todavía alto, el Treasury a 10 años pasó de 4,96 % a 5,06 % según InfoMoney (el script lo daba en 4,92 % al cierre del lunes), y el WTI subió cerca de 4,9 % a US$ 86,4 por temor a una nueva escalada entre EE. UU. e Irán (Exame, Yahoo Finance). El S\u0026P 500 igual subió 0,81 % a 7.404, liderado por tecnológicas. Mi lectura: es un factor global, pero no pegó igual en todos lados: Wall Street subió y los emergentes de la cartera bajaron. Para Brasil y Argentina, una tasa larga de EE. UU. arriba de 5 % encarece el fondeo en dólares y le quita atractivo al carry. El mercado ya descuenta una suba de la Fed el 9 de diciembre; un payroll fuerte el viernes 4 lo consolidaría."
+                                    },
+                                    {
+                                        "titulo":  "Argentina: las acciones cayeron, pero el riesgo país no rompió 1.000",
+                                        "texto":  "Hecho: el riesgo país abrió en 1.022 y cerró en 968, 25 puntos debajo del lunes (Infobae; otros medios dan 964). El Merval perdió 2,1 % en pesos, con bancos como BBVA en -7 % en Nueva York, mientras YPF subió 4,1 % con el petróleo (Infobae). El BCRA no compró dólares en la primera rueda de diciembre y el mayorista subió $ 7 a $ 1.617; las reservas brutas subieron unos US$ 1.937 millones a US$ 49.373 millones, por la vuelta técnica de encajes de fin de mes, no por compras (Infobae, Ámbito). Interpreto que la deuda encontró compradores cerca de 1.000 puntos aun con el Treasury en 5 %, una señal algo mejor que la de las acciones. Lo que sigue sin respuesta es con qué dólares se pagan los vencimientos del 9 de enero; un repo o canje anunciado cambiaría la lectura."
+                                    }
+                                ],
+                     "noche":  "Desde el cierre del lunes 30 hasta esta noche (el informe se generó cerca de las 22:20 del martes, por eso incluye la rueda completa de hoy, que el tablero todavía no muestra en sus series). Martes 1: Ibovespa -2,08 % a 174.631 y dólar +0,33 % a R$ 5,587 (Exame); DI de enero 2028 en 13,62 % (InfoMoney). En Argentina, Merval -2,1 % a 83.941, riesgo país 968 (-25), mayorista $ 1.617, CCL $ 1.754,43 y MEP $ 1.656,68; el BCRA no compró (Infobae). En EE. UU., S\u0026P 500 +0,81 %, Nasdaq +1,31 %, Treasury a 10 años en torno a 5,06 % y WTI +4,9 % (Exame, InfoMoney). No encontré los cierres de hoy de EWZ, PAGS, NU ni GGAL. Mañana miércoles 2 se publica el PIB del tercer trimestre de Brasil (fecha estimada).",
+                     "activos":  [
+                                     {
+                                         "id":  "EWZ",
+                                         "pais":  "Brasil",
+                                         "nombre":  "EWZ",
+                                         "impacto":  "Adverso",
+                                         "que_paso":  "Cerró el lunes 30 en US$ 33,27, +0,5 % (script), con el Ibovespa +1,0 % a 178.348 y el dólar casi sin cambios en R$ 5,55 según el script. Hoy martes el Ibovespa cayó 2,08 % a 174.631 y el dólar subió 0,33 % a R$ 5,587 (Exame); no tengo el cierre de EWZ de hoy, pero bolsa y moneda jugaron en contra a la vez.",
+                                         "lectura":  "Interpreto que fue una corrección del rally de noviembre más que un cambio de tendencia: el mercado esperaba señales concretas de Trabuco y no las tuvo, y el exterior sumó presión con tasas largas en alza. Los bancos privados, que pesan mucho en EWZ, cayeron más de 3 %; Petrobras quedó casi neutra pese al salto del petróleo.",
+                                         "vigilar":  "El PIB del tercer trimestre (miércoles 2), si el real vuelve arriba de R$ 5,60 y los nombres del equipo de Trabuco."
+                                     },
+                                     {
+                                         "id":  "PAGS",
+                                         "pais":  "Brasil",
+                                         "nombre":  "PagBank",
+                                         "impacto":  "Adverso",
+                                         "que_paso":  "Subió 5,6 % el lunes 30 a US$ 8,73 (script), sin noticia propia que lo explique. Hoy los DI subieron por primera vez en siete ruedas (InfoMoney). No encontré noticias de la empresa ni su cierre de hoy.",
+                                         "lectura":  "Es el activo de la cartera más ligado a la tasa local: recortó su guía 2026 por la Selic alta, así que la baja de los DI lo impulsó y la suba de hoy le juega en contra. Mi lectura: su suba del lunes fue la continuación de esa apuesta a tasas más bajas, que hoy se frenó.",
+                                         "vigilar":  "La curva DI, el Copom del 8 y 9 de diciembre y la fecha de corte del dividendo (14 de diciembre)."
+                                     },
+                                     {
+                                         "id":  "NU",
+                                         "pais":  "Brasil",
+                                         "nombre":  "Nu Holdings",
+                                         "impacto":  "Neutral",
+                                         "que_paso":  "Cerró el lunes 30 en US$ 12,97, +0,5 % (script). No encontré noticias propias verificables ni su cierre de hoy.",
+                                         "lectura":  "Sin novedad de la empresa. Su sensibilidad a la tasa de EE. UU. es mayor que la de PAGS, y hoy el Treasury superó 5 %, aunque las tecnológicas de Nasdaq subieron. No fuerzo una causa: el próximo dato propio es el Investor Day.",
+                                         "vigilar":  "El Investor Day del 8 de diciembre en Nueva York (confirmado por la empresa) y el Treasury a 10 años."
+                                     },
+                                     {
+                                         "id":  "MERVAL",
+                                         "pais":  "Argentina",
+                                         "nombre":  "Merval",
+                                         "impacto":  "Adverso",
+                                         "que_paso":  "Cerró el lunes 30 en 85.708 (+2,4 %; script con dato de Rava), con GGAL de US$ 28,08 a US$ 29,20 (+4,0 %) e YPF de US$ 31,85 a US$ 33,11 (+4,0 %) en Nueva York (script). Hoy cayó 2,1 % a 83.941 en pesos, con BBVA -7,3 % y Edenor -6,9 % en Nueva York, mientras YPF subió 4,1 % (Infobae). Acumula -21,6 % en pesos en el año.",
+                                         "lectura":  "La baja fue liderada por bancos y servicios públicos, los más sensibles a tasas y riesgo país; YPF se despegó por el petróleo. Interpreto que es un mercado que no sostiene los rebotes mientras no se despeje el financiamiento de 2027, y que hoy además pagó el clima regional negativo.",
+                                         "vigilar":  "Si los bancos recuperan cuando el riesgo país se mantiene debajo de 1.000."
+                                     },
+                                     {
+                                         "id":  "TC",
+                                         "pais":  "Argentina",
+                                         "nombre":  "Tipo de cambio",
+                                         "impacto":  "Neutral",
+                                         "que_paso":  "El mayorista cerró el lunes en $ 1.608,47 según el script y hoy en $ 1.617, otro máximo nominal (Infobae). El CCL quedó en $ 1.754,43 y el MEP en $ 1.656,68 (Infobae); el blue figura en $ 1.695 al lunes (script). El BCRA no compró dólares hoy, después de comprar US$ 112 millones el lunes y unos US$ 517 millones en noviembre (Infobae).",
+                                         "lectura":  "La suba es gradual y sigue lejos del techo de la banda. Interpreto que el Gobierno sigue convalidando un dólar oficial más alto a cambio de acumular reservas; la ausencia de compras hoy es un solo día, pero en diciembre la demanda estacional de pesos debería ayudar.",
+                                         "vigilar":  "Si el BCRA retoma compras diarias y si el récord del mayorista se traslada al CCL."
+                                     },
+                                     {
+                                         "id":  "BONOS",
+                                         "pais":  "Argentina",
+                                         "nombre":  "Bonos y riesgo país",
+                                         "impacto":  "Neutral",
+                                         "que_paso":  "El riesgo país subió de 960 a 985 el lunes 30 (script) y hoy, tras tocar 1.022 a la mañana, cerró en 968 (Infobae). El AL30D cerró el lunes en US$ 49,25 contra US$ 49,40 del jueves 26 (Rava). Las reservas brutas subieron a US$ 49.373 millones por un movimiento técnico (Infobae).",
+                                         "lectura":  "Mi lectura: con el Treasury a 10 años arriba de 5 %, que el riesgo país baje es una señal de resistencia, pero no de solución. El mercado sigue cobrando la duda sobre cómo se cubren los pagos del 9 de enero y el riesgo electoral de 2027, y en noviembre los bonos perdieron cerca de 17 % según Infobae.",
+                                         "vigilar":  "Un anuncio de repo o canje, la revisión del FMI y la licitación del Tesoro del 15 de diciembre."
+                                     }
+                                 ],
+                     "noticias":  [
+                                      {
+                                          "region":  "Brasil",
+                                          "activos":  "EWZ, PAGS, NU",
+                                          "impacto":  "Adverso",
+                                          "titulo":  "La Bolsa de San Pablo perdió más de 2 % porque Trabuco habló de responsabilidad fiscal pero sin medidas ni plazos",
+                                          "lectura":  "Es la causa principal de la baja de la parte brasileña: el mercado empieza a pedir hechos después de un rally de noviembre basado en expectativas.",
+                                          "medio":  "Exame",
+                                          "url":  "https://exame.com/invest/mercados/ibovespa-hoje-01-12-2026/"
+                                      },
+                                      {
+                                          "region":  "Argentina",
+                                          "activos":  "Bonos, riesgo país, Merval, tipo de cambio",
+                                          "impacto":  "Neutral",
+                                          "titulo":  "El riesgo país pasó 1.000 a la mañana y cerró en 968, mientras las acciones cayeron y el mayorista tocó otro récord",
+                                          "lectura":  "Los bonos resistieron mejor que las acciones; interpreto que hay compradores cerca de 1.000 puntos, aunque la incertidumbre de enero sigue sin resolverse.",
+                                          "medio":  "Infobae",
+                                          "url":  "https://www.infobae.com/economia/2026/12/01/el-riesgo-pais-cerro-a-la-baja-tras-superar-los-1000-puntos-el-dolar-subio-por-segundo-dia-y-cayeron-las-acciones-argentinas/"
+                                      },
+                                      {
+                                          "region":  "Brasil",
+                                          "activos":  "PAGS, NU, EWZ",
+                                          "impacto":  "Adverso",
+                                          "titulo":  "Las tasas futuras cortaron seis bajas seguidas, empujadas sobre todo por los Treasuries y el petróleo",
+                                          "lectura":  "La suba de los DI encarece el fondeo de PAGS y NU; que el motor sea externo indica que la baja de tasas brasileñas depende también de la Fed.",
+                                          "medio":  "InfoMoney",
+                                          "url":  "https://www.infomoney.com.br/mercados/taxas-sobem-em-correcao-apos-efeito-trabuco-puxadas-por-treasuries-e-petroleo/"
+                                      },
+                                      {
+                                          "region":  "Global",
+                                          "activos":  "EWZ, NU, bonos",
+                                          "impacto":  "Adverso",
+                                          "titulo":  "Wall Street subió con las tecnológicas, pero la tasa a 10 años de EE. UU. superó 5 % y el petróleo saltó casi 5 %",
+                                          "lectura":  "Datos laborales firmes refuerzan una suba de la Fed la semana próxima; para emergentes, el costo del dólar sube aunque las acciones de EE. UU. mejoren.",
+                                          "medio":  "JournalArta",
+                                          "url":  "https://journalarta.com/en/2026/12/02/stock-market-today-nasdaq-leads-as-oil-and-treasury-yields-rise/"
+                                      },
+                                      {
+                                          "region":  "Argentina",
+                                          "activos":  "Bonos, riesgo país",
+                                          "impacto":  "Adverso",
+                                          "titulo":  "Análisis: crédito externo más caro, bonos en baja y elecciones en el horizonte limitan el alivio de compras del BCRA y renovaciones del Tesoro",
+                                          "lectura":  "Resume por qué el riesgo país no baja con fuerza pese a las buenas noticias locales: el problema es el costo y el acceso al financiamiento en 2027.",
+                                          "medio":  "Infobae",
+                                          "url":  "https://www.infobae.com/economia/2026/12/01/riesgo-pais-al-alza-la-argentina-arranca-diciembre-con-la-deuda-bajo-presion-y-la-incertidumbre-electoral-latente/"
+                                      }
+                                  ],
+                     "agenda":  [
+                                    {
+                                        "fecha":  "2026-12-02",
+                                        "evento":  "PIB del tercer trimestre de Brasil (fecha estimada)",
+                                        "activos":  "EWZ, PAGS, NU",
+                                        "por_que":  "Un dato débil reforzaría la idea de que la Selic ya llegó a su techo."
+                                    },
+                                    {
+                                        "fecha":  "2026-12-04",
+                                        "evento":  "Empleo de EE. UU. (payroll) de noviembre (fecha estimada)",
+                                        "activos":  "EWZ, NU, bonos",
+                                        "por_que":  "Con el Treasury arriba de 5 %, un dato fuerte consolidaría la suba de la Fed."
+                                    },
+                                    {
+                                        "fecha":  "2026-12-08",
+                                        "evento":  "Última reunión del Copom del año (8 y 9 de diciembre)",
+                                        "activos":  "EWZ, PAGS, NU",
+                                        "por_que":  "Se espera que mantenga la Selic en 13,75 %; importa el tono sobre 2027."
+                                    },
+                                    {
+                                        "fecha":  "2026-12-08",
+                                        "evento":  "Investor Day de Nu Holdings en Nueva York",
+                                        "activos":  "NU",
+                                        "por_que":  "Confirmado por la empresa; puede dar metas de mediano plazo sobre crecimiento, crédito y mora."
+                                    },
+                                    {
+                                        "fecha":  "2026-12-09",
+                                        "evento":  "Decisión de la Fed de diciembre (8 y 9 de diciembre; fecha estimada)",
+                                        "activos":  "EWZ, PAGS, NU, bonos",
+                                        "por_que":  "El mercado espera una suba; importa la guía para 2027."
+                                    },
+                                    {
+                                        "fecha":  "2026-12-14",
+                                        "evento":  "Fecha de corte del dividendo adicional de PagBank (US$ 0,26 por acción); pago el 30 de diciembre",
+                                        "activos":  "PAGS",
+                                        "por_que":  "Confirmado por la empresa con el balance del tercer trimestre."
+                                    },
+                                    {
+                                        "fecha":  "2026-12-15",
+                                        "evento":  "IPC de noviembre (INDEC) y licitación del Tesoro con vencimientos de unos $ 14,7 billones en manos privadas (fecha estimada)",
+                                        "activos":  "Merval, bonos, tipo de cambio",
+                                        "por_que":  "Dirá si la suba del mayorista pasa a precios y si el Tesoro sigue renovando todo."
+                                    },
+                                    {
+                                        "fecha":  "2026-12-31",
+                                        "evento":  "Revisión del FMI y desembolso de unos US$ 870 millones (fecha estimada: en algún momento de diciembre)",
+                                        "activos":  "Bonos, reservas, riesgo país",
+                                        "por_que":  "Es parte de los dólares contados para enero; un atraso agrandaría el faltante."
+                                    },
+                                    {
+                                        "fecha":  "2027-01-05",
+                                        "evento":  "Inicio del nuevo mandato de Lula y asunción de Trabuco en Hacienda (fecha estimada)",
+                                        "activos":  "EWZ, PAGS, NU",
+                                        "por_que":  "Desde ahí el mercado va a medir si las promesas fiscales se convierten en medidas."
+                                    },
+                                    {
+                                        "fecha":  "2027-01-09",
+                                        "evento":  "Vencimiento de Globales y Bonares, unos US$ 4.400 millones (el AL30 paga el 11 de enero según Rava)",
+                                        "activos":  "AL30D, Globales, riesgo país",
+                                        "por_que":  "Primer pago grande de 2027; el mercado quiere ver con qué dólares se paga."
+                                    },
+                                    {
+                                        "fecha":  "2027-02-25",
+                                        "evento":  "Balance del cuarto trimestre de Nu Holdings (fecha estimada)",
+                                        "activos":  "NU",
+                                        "por_que":  "Mostrará si la mora sigue subiendo."
+                                    },
+                                    {
+                                        "fecha":  "2027-02-26",
+                                        "evento":  "Balance del cuarto trimestre de PagBank (fecha estimada)",
+                                        "activos":  "PAGS",
+                                        "por_que":  "Primer control de la guía recortada y de la recompra."
+                                    }
+                                ],
+                     "limites":  "Este informe se generó cerca de las 22:20 del martes 1, muy después del horario previsto de las 9:30; por eso incluye la rueda completa de hoy, que el tablero todavía no muestra porque el script excluye la fecha del día. Las cifras de hoy salen de medios, no del script. Riesgo país: el script da 985 para el lunes 30 y Infobae 993; para hoy Infobae da 968 y otras agencias 964; usé Infobae para hoy y el script para el lunes. Merval de hoy: Infobae da 83.941 (-2,1 %), Rava 83.894 y El Vocero -1,5 %; usé Infobae. El Merval y el AL30D del lunes 30 salen de Rava (85.708,2 y US$ 49,25); no encontré el AL30D del viernes 27. Treasury a 10 años: el script da 4,92 % al lunes e InfoMoney 4,96 % como cierre previo; difieren por horario y fuente. Brent: el script y Exame usan contratos distintos, por eso no cité su nivel; usé el WTI. Compras del BCRA de noviembre: Infobae y NA dicen US$ 517 millones y El Cronista US$ 451 millones. No encontré los cierres de hoy de EWZ, PAGS, NU ni GGAL, ni el blue de hoy, ni noticias propias de PAGS o NU en el período. La nota de JournalArta es una foto de mediodía; los cierres de Wall Street los tomé de Exame. No verifiqué un titular sobre la muerte de Warren Buffett que apareció en Yahoo Finance; no tiene relación directa con la cartera y lo dejé afuera. Las fechas del FMI, la Fed, el payroll, el PIB de Brasil, el IPC, la asunción del gobierno brasileño y los balances del cuarto trimestre no están confirmadas oficialmente."
                  }
              ]
 }
