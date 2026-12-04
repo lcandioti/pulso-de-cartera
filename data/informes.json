@@ -4565,6 +4565,234 @@
                                     }
                                 ],
                      "limites":  "El informe se generó cerca de las 18:20 del jueves 3, muy después de las 9:30 previstas; por eso incluye la rueda de hoy con cifras de medios, que el tablero todavía no muestra porque el script excluye la fecha del día. Cierres de hoy: no encontré cierres oficiales; el Ibovespa sale de InfoMoney (-1,13 % a 170.716 a las 17:21) y Estadão (-1,39 % a 170.230), y el dólar de InfoMoney (R$ 5,686, +1,76 %, con una máxima publicada menor que el cierre) y Estadão (R$ 5,658, +1,26 %). Merval y riesgo país de hoy son datos de las 14:20, no de cierre; el máximo del riesgo país fue 1.054 según Infobae y Cadena 3 y 1.010 según Ámbito. Infobae da el mayorista de hoy en baja de 0,19 % a $ 1.619, lo que no cuadra con el cierre previo de $ 1.615 publicado por la misma fuente; usé el valor de Ámbito ($ 1.618). El Merval del miércoles (83.528) sale de El Cronista, que lo llama MSCI Merval; coincide con la caída de 0,4 % contra el dato de Rava del martes. No encontré el precio del AL30D del miércoles ni de hoy, por eso el tablero lo muestra al martes 1. El riesgo país del script llega solo al martes 1 (969); el 996 del miércoles es de Infobae y Cronista. No pude leer Money Times (acceso bloqueado). Las tasas DI de hoy solo aparecían en un resumen no verificable y no las usé. Los titulares de Infobae sobre un préstamo de US$ 1.700 millones a YPF y la fecha del directorio del FMI no los pude confirmar, y el préstamo no se incluyó. No encontré noticias propias de PAGS ni NU que expliquen sus bajas del miércoles. Las fechas de la Fed, el payroll, el IPC, el FMI, la asunción de Lula y los balances del cuarto trimestre no están confirmadas oficialmente."
+                 },
+                 {
+                     "fecha":  "2026-12-04",
+                     "cierre":  "2026-12-03",
+                     "generado":  "2026-12-04T09:45:00-03:00",
+                     "tono":  "Adverso",
+                     "titular":  "Brasil cobró caro la marcha atrás de Lula con el gasto y Argentina sumó su propia caída en acciones: la cartera llega al payroll y al paquete fiscal con todas sus posiciones en rojo",
+                     "resumen":  "El jueves 3 EWZ cayó 2,6 % a US$ 31,36, PAGS 4,0 % a US$ 7,98 y NU 2,7 % a US$ 12,16, después de que Lula descartara recortar el gasto en salud y educación y el dólar saltara a R$ 5,68 (script; Ibovespa -1,11 % a 170.703; TMC, Exame). En Argentina el Merval perdió 2,7 % a 81.288, YPF 4,8 % y GGAL 1,2 % en Nueva York, aunque el riesgo país bajó de 996 a 984 tras tocar 1.054 a la apertura (script, Infobae). Con Wall Street plana, la caída fue regional y no global. Mi lectura: la cartera depende ahora de dos anuncios, el paquete fiscal brasileño y una señal sobre cómo Argentina financia 2027, y esta mañana ninguno llegó todavía.",
+                     "puntos":  [
+                                    {
+                                        "titulo":  "Brasil: el mercado castigó que el ajuste pierda su pieza central",
+                                        "texto":  "Hecho: el dólar comercial cerró en R$ 5,6864 (+1,77 %) y el Ibovespa bajó 1,11 %, su tercera caída seguida (O Repórter, TMC). Exame lo atribuye a que Lula frenó la discusión sobre limitar el gasto en salud y educación. Según Bloomberg, la PEC en preparación tendría hasta R$ 50.000 millones en recortes y R$ 20.000 millones en ingresos, con un recorte de 30 % de enmiendas parlamentarias. Interpreto que el mercado valora menos los ingresos nuevos que los recortes de gasto obligatorio: sin ellos, la deuda sigue creciendo y eso sube los DI y el costo de capital de todas las empresas brasileñas. Un paquete con gatillos de gasto creíbles cambiaría la lectura."
+                                    },
+                                    {
+                                        "titulo":  "Las fintech volvieron a caer más que el índice",
+                                        "texto":  "Hecho: PAGS perdió 4,0 % y NU 2,7 %, contra -2,6 % de EWZ y -1,11 % del Ibovespa en reales (script). En dos ruedas PAGS acumula cerca de -8 % y NU -5,7 %. No encontré noticias propias de ninguna de las dos. Mi lectura: el mercado cobra doble a las empresas que dependen del crédito al consumo y de la tasa local, porque un real débil empuja la inflación y aleja la baja de la Selic justo cuando la economía se contrae. Lo que cambiaría la lectura: un Copom (9 de diciembre) que abra la puerta a recortes o un Investor Day de Nu (8 de diciembre) con la mora controlada."
+                                    },
+                                    {
+                                        "titulo":  "Argentina: los bonos se sostienen, las acciones no",
+                                        "texto":  "Hecho: el riesgo país cerró en 984 tras tocar 1.054, con AL35D hasta +1,8 % y GD30D/GD35D hasta +1,1 % (La Nación, Infobae), pero el Merval cayó 2,7 % y en dólares acumula -4,5 % en diciembre (Infobae). YPF bajó 4,8 % en Nueva York con el Brent -2,5 % a US$ 92,94 (script). El BCRA compró US$ 61 millones y las reservas subieron US$ 363 millones a US$ 49.166 millones, ayudadas por el oro (Infobae). Interpreto que el mercado ve cubierto el pago de enero pero no ve crecimiento: por eso compra deuda corta y vende bancos y energía. La divergencia se cerraría con un anuncio de financiamiento para 2027 con montos."
+                                    }
+                                ],
+                     "noche":  "Esta mañana Brasil sigue bajo presión: el dólar futuro de enero subía 0,42 % a R$ 5,714 y el Ibovespa futuro caía entre 0,6 % y 0,85 % antes de las 9:20 (InfoMoney, Space Money). El paquete fiscal se anunciaría hoy según BPMoney, aunque otra fuente lo ubica para el lunes 7. En EE. UU. el Treasury a 10 años cerró el jueves en 5,08 % (script) y los futuros bajaban antes del payroll de noviembre, que sale a las 10:30 de Argentina con una expectativa de unos 90.000 empleos. El mercado le asigna más de 90 % de probabilidad a una suba de la Fed el 9 de diciembre. Bitcoin siguió cayendo debajo de US$ 53.000. No encontré noticias de Argentina posteriores al cierre ni novedades de PAGS o NU.",
+                     "activos":  [
+                                     {
+                                         "id":  "EWZ",
+                                         "pais":  "Brasil",
+                                         "nombre":  "EWZ",
+                                         "impacto":  "Adverso",
+                                         "que_paso":  "Cayó 2,6 % el jueves 3 a US$ 31,36 (script), con el Ibovespa -1,11 % a 170.703 y el dólar a R$ 5,6864 (+1,77 %) según O Repórter y TMC. Esta mañana el Ibovespa futuro y el real seguían cediendo.",
+                                         "lectura":  "La baja en dólares duplicó la del índice local porque se sumaron Bolsa y moneda. El S\u0026P 500 subió 0,06 % (script): el factor es local, fiscal. Son tres ruedas seguidas de caída desde el PIB negativo.",
+                                         "vigilar":  "El contenido del paquete fiscal (hoy o el lunes 7) y si el dólar vuelve debajo de R$ 5,60."
+                                     },
+                                     {
+                                         "id":  "PAGS",
+                                         "pais":  "Brasil",
+                                         "nombre":  "PagBank",
+                                         "impacto":  "Adverso",
+                                         "que_paso":  "Perdió 4,0 % a US$ 7,98 (script), por debajo de US$ 8 por primera vez en el período del tablero. No encontré noticias de la empresa.",
+                                         "lectura":  "Sin causa propia, interpreto que paga su sensibilidad a la tasa local y al consumo de pequeñas empresas, en una economía que se contrae y con un real que aleja los recortes de la Selic. La morosidad de más de 90 días ya había subido a 3,8 % en el tercer trimestre.",
+                                         "vigilar":  "El Copom del 9 de diciembre y la fecha de corte del dividendo de US$ 0,26 (14 de diciembre)."
+                                     },
+                                     {
+                                         "id":  "NU",
+                                         "pais":  "Brasil",
+                                         "nombre":  "Nu Holdings",
+                                         "impacto":  "Adverso",
+                                         "que_paso":  "Bajó 2,7 % a US$ 12,16 (script), casi igual que EWZ. No encontré noticias propias verificables.",
+                                         "lectura":  "Esta vez acompañó al índice en lugar de caer más, lo que sugiere que pesó el factor Brasil y no algo específico de Nu. Su exposición a México y Colombia la protege en parte del riesgo fiscal brasileño, pero su crédito sigue concentrado en Brasil.",
+                                         "vigilar":  "El Investor Day del 8 de diciembre: metas de crecimiento, rentabilidad y mora."
+                                     },
+                                     {
+                                         "id":  "MERVAL",
+                                         "pais":  "Argentina",
+                                         "nombre":  "Merval",
+                                         "impacto":  "Adverso",
+                                         "que_paso":  "Cayó 2,7 % a 81.288 el jueves 3 (script, dato de Infobae). En Nueva York YPF bajó de US$ 34,12 a US$ 32,48 (-4,8 %) y GGAL de US$ 26,64 a US$ 26,32 (-1,2 %); ARGT perdió 1,7 % (script). Telecom cayó 6 % y Supervielle 4,3 % (Infobae).",
+                                         "lectura":  "Parte de la baja es global: el Brent cayó 2,5 % y arrastró a YPF. Pero el resto es local, porque las acciones cayeron con el riesgo país en baja. Interpreto que el mercado separa la capacidad de pago de corto plazo, que ve resuelta, del crecimiento, que no ve.",
+                                         "vigilar":  "Si las acciones acompañan a los bonos cuando el riesgo país se mantiene debajo de 1.000."
+                                     },
+                                     {
+                                         "id":  "TC",
+                                         "pais":  "Argentina",
+                                         "nombre":  "Tipo de cambio",
+                                         "impacto":  "Neutral",
+                                         "que_paso":  "El mayorista cerró el jueves 3 en $ 1.618 (+0,19 %), nuevo máximo nominal del año, y el Banco Nación en $ 1.640-1.645 según la fuente (Infobae, La Nación). El CCL pasó de $ 1.742,9 a $ 1.750,6 y el blue de $ 1.670 a $ 1.665 (script). El BCRA compró US$ 61 millones y las reservas subieron a US$ 49.166 millones (Infobae).",
+                                         "lectura":  "El peso se deprecia despacio y la brecha con el CCL sigue cerca de 8 %: no hay tensión cambiaria. Mi lectura: las compras del BCRA ayudan, pero el ritmo (US$ 99 millones en tres ruedas) es chico frente a los pagos de enero. La suba de reservas de ayer se explica en buena parte por el oro.",
+                                         "vigilar":  "El ritmo de compras del BCRA y la evolución de las reservas brutas."
+                                     },
+                                     {
+                                         "id":  "BONOS",
+                                         "pais":  "Argentina",
+                                         "nombre":  "Bonos y riesgo país",
+                                         "impacto":  "Neutral",
+                                         "que_paso":  "El riesgo país bajó de 996 a 984 el jueves 3 (script), después de tocar 1.054 a la apertura (Infobae, La Nación). Los bonos rebotaron por la tarde: AL35D hasta +1,8 % y GD30D/GD35D hasta +1,1 % (La Nación). No encontré el precio del AL30D del miércoles ni del jueves.",
+                                         "lectura":  "Es la segunda vez en la semana que el riesgo país supera 1.000 y vuelve a bajar: interpreto que hay compradores en esa zona, pero sin una novedad que lo empuje claramente hacia abajo. El máximo del año sigue siendo 1.094 (24 de noviembre).",
+                                         "vigilar":  "El directorio del FMI y cualquier anuncio de repo o colocación antes del pago del 9 de enero."
+                                     }
+                                 ],
+                     "noticias":  [
+                                      {
+                                          "region":  "Brasil",
+                                          "activos":  "EWZ, PAGS, NU",
+                                          "impacto":  "Adverso",
+                                          "titulo":  "La Bolsa brasileña encadenó su tercera baja y el dólar cerró en R$ 5,68 después de que Lula frenara recortes en salud y educación",
+                                          "lectura":  "Es el motivo directo de la caída de la pata brasileña del jueves: el mercado lee menos ajuste de gasto y más prima de riesgo.",
+                                          "medio":  "Exame",
+                                          "url":  "https://exame.com/invest/mercados/ibovespa-hoje-03-12-2026/"
+                                      },
+                                      {
+                                          "region":  "Brasil",
+                                          "activos":  "EWZ, PAGS, NU",
+                                          "impacto":  "Neutral",
+                                          "titulo":  "El Gobierno prepara una PEC con hasta R$ 50.000 millones en recortes y R$ 20.000 millones en ingresos, primera prueba para Trabuco",
+                                          "lectura":  "Si el paquete llega con estos montos y recortes concretos, puede frenar la suba del dólar; si se reduce o se demora, refuerza la lectura pesimista.",
+                                          "medio":  "InvestNews (con Bloomberg)",
+                                          "url":  "https://investnews.com.br/economia/novo-pacote-fiscal-de-lula-de-r-70-bilhoes-sera-primeiro-teste-do-efeito-trabuco/"
+                                      },
+                                      {
+                                          "region":  "Brasil",
+                                          "activos":  "EWZ, PAGS, NU",
+                                          "impacto":  "Neutral",
+                                          "titulo":  "Lula acordó con los presidentes de las cámaras presentar el paquete fiscal el viernes, con PEC y proyecto de ley",
+                                          "lectura":  "Fija el anuncio como el dato del día para el real y los DI; otra fuente lo ubica el lunes 7, así que la fecha no es firme.",
+                                          "medio":  "BPMoney",
+                                          "url":  "https://bpmoney.com.br/politica/lula-alcolumbre-motta-acordo-pacote-fiscal-sexta/"
+                                      },
+                                      {
+                                          "region":  "Argentina",
+                                          "activos":  "Merval, bonos, tipo de cambio",
+                                          "impacto":  "Adverso",
+                                          "titulo":  "El riesgo país volvió debajo de 1.000 pero las acciones argentinas cayeron hasta 6 % en Nueva York",
+                                          "lectura":  "Confirma la divergencia: la deuda encuentra compradores y las acciones no; YPF y bancos siguen siendo lo más castigado.",
+                                          "medio":  "Infobae",
+                                          "url":  "https://www.infobae.com/economia/2026/12/03/jornada-financiera-el-riesgo-pais-se-alejo-de-los-1000-puntos-y-las-acciones-argentinas-cayeron-hasta-6-en-wall-street/"
+                                      },
+                                      {
+                                          "region":  "Argentina",
+                                          "activos":  "Bonos, riesgo país",
+                                          "impacto":  "Neutral",
+                                          "titulo":  "Los bonos en dólares rebotaron hasta 1,8 % y el riesgo país cerró en 984 tras pasar 1.050",
+                                          "lectura":  "El rebote se concentró en Bonares y Globales 2030 y 2035; ayuda a la parte de bonos de la cartera, aunque sigue lejos de los niveles de octubre.",
+                                          "medio":  "La Nación",
+                                          "url":  "https://www.lanacion.com.ar/economia/el-riesgo-pais-vuelve-a-superar-los-1000-puntos-y-se-acerca-a-su-valor-maximo-del-ano-nid03122026/"
+                                      },
+                                      {
+                                          "region":  "Argentina",
+                                          "activos":  "Tipo de cambio, reservas",
+                                          "impacto":  "Neutral",
+                                          "titulo":  "El mayorista marcó un nuevo máximo nominal en $ 1.618 mientras el BCRA sumó otra compra y el blue bajó",
+                                          "lectura":  "Depreciación gradual sin tensión: la brecha no se amplía. Las compras del BCRA son positivas pero chicas frente a las necesidades de enero.",
+                                          "medio":  "Ámbito",
+                                          "url":  "https://www.ambito.com/finanzas/el-dolar-blue-cedio-5-y-la-brecha-perforo-el-3-un-nuevo-record-del-oficia-n6352306"
+                                      },
+                                      {
+                                          "region":  "Brasil",
+                                          "activos":  "EWZ, PAGS, NU",
+                                          "impacto":  "Adverso",
+                                          "titulo":  "Esta mañana el dólar futuro sube a R$ 5,71 y el Ibovespa futuro cae antes del payroll",
+                                          "lectura":  "La presión sigue en la apertura del viernes; el anuncio fiscal y el dato de empleo de EE. UU. van a definir el cierre de la semana.",
+                                          "medio":  "InfoMoney",
+                                          "url":  "https://www.infomoney.com.br/mercados/ibovespa-futuro-cai-com-cautela-antes-de-dados-de-emprego-dos-eua/"
+                                      },
+                                      {
+                                          "region":  "Global",
+                                          "activos":  "EWZ, NU, bonos",
+                                          "impacto":  "Neutral",
+                                          "titulo":  "Wall Street cerró casi plana y el Treasury a 10 años sigue cerca de 5,1 % antes del dato de empleo",
+                                          "lectura":  "Wall Street plana muestra que la caída de la cartera fue regional. Un payroll fuerte reforzaría la suba de la Fed y el dólar global, malo para Brasil y Argentina.",
+                                          "medio":  "Rio Times",
+                                          "url":  "https://www.riotimesonline.com/global-economy-briefing-december-4-2026/"
+                                      }
+                                  ],
+                     "agenda":  [
+                                    {
+                                        "fecha":  "2026-12-04",
+                                        "evento":  "Anuncio del paquete fiscal de Brasil: PEC y proyecto de ley (fecha estimada: hoy o el lunes 7)",
+                                        "activos":  "EWZ, PAGS, NU",
+                                        "por_que":  "Dirá si hay recortes de gasto creíbles; es el dato que puede frenar la suba del dólar."
+                                    },
+                                    {
+                                        "fecha":  "2026-12-04",
+                                        "evento":  "Empleo de EE. UU. (payroll) de noviembre, 10:30 de Argentina",
+                                        "activos":  "EWZ, NU, bonos",
+                                        "por_que":  "Se esperan unos 90.000 empleos; un dato fuerte reforzaría la suba de la Fed y el Treasury arriba de 5 %."
+                                    },
+                                    {
+                                        "fecha":  "2026-12-08",
+                                        "evento":  "Última reunión del Copom del año (8 y 9 de diciembre)",
+                                        "activos":  "EWZ, PAGS, NU",
+                                        "por_que":  "Se espera que mantenga la Selic en 13,75 %; con PIB negativo y real débil importa la guía para 2027."
+                                    },
+                                    {
+                                        "fecha":  "2026-12-08",
+                                        "evento":  "Investor Day de Nu Holdings en Nueva York",
+                                        "activos":  "NU",
+                                        "por_que":  "Confirmado por la empresa; puede dar metas de crecimiento, crédito y mora."
+                                    },
+                                    {
+                                        "fecha":  "2026-12-09",
+                                        "evento":  "Decisión de la Fed de diciembre (8 y 9 de diciembre)",
+                                        "activos":  "EWZ, PAGS, NU, bonos",
+                                        "por_que":  "El mercado descuenta más de 90 % de probabilidad de una suba de 0,25 punto."
+                                    },
+                                    {
+                                        "fecha":  "2026-12-14",
+                                        "evento":  "Fecha de corte del dividendo adicional de PagBank (US$ 0,26 por acción); pago el 30 de diciembre",
+                                        "activos":  "PAGS",
+                                        "por_que":  "Confirmado por la empresa con el balance del tercer trimestre."
+                                    },
+                                    {
+                                        "fecha":  "2026-12-15",
+                                        "evento":  "IPC de noviembre (INDEC) y licitación del Tesoro (fecha estimada)",
+                                        "activos":  "Merval, bonos, tipo de cambio",
+                                        "por_que":  "Dirá si la suba del mayorista pasa a precios y si el Tesoro sigue renovando."
+                                    },
+                                    {
+                                        "fecha":  "2026-12-15",
+                                        "evento":  "Directorio del FMI: tercera revisión y desembolso de unos US$ 900 millones (fecha estimada: mediados de diciembre)",
+                                        "activos":  "Bonos, reservas, riesgo país",
+                                        "por_que":  "Es parte de los dólares contados para enero; un atraso agrandaría el faltante."
+                                    },
+                                    {
+                                        "fecha":  "2027-01-05",
+                                        "evento":  "Inicio del nuevo mandato de Lula (fecha estimada)",
+                                        "activos":  "EWZ, PAGS, NU",
+                                        "por_que":  "Desde ahí el mercado medirá si las promesas fiscales se aprueban."
+                                    },
+                                    {
+                                        "fecha":  "2027-01-09",
+                                        "evento":  "Vencimiento de Globales y Bonares, unos US$ 4.400 millones (el AL30 paga el 11 de enero según Rava)",
+                                        "activos":  "AL30D, Globales, riesgo país",
+                                        "por_que":  "Primer pago grande de 2027; el mercado quiere ver con qué dólares se paga."
+                                    },
+                                    {
+                                        "fecha":  "2027-02-24",
+                                        "evento":  "Balance del cuarto trimestre de Nu Holdings (fecha estimada)",
+                                        "activos":  "NU",
+                                        "por_que":  "Mostrará si la mora sube con una economía que se contrae."
+                                    },
+                                    {
+                                        "fecha":  "2027-02-26",
+                                        "evento":  "Balance del cuarto trimestre de PagBank (fecha estimada)",
+                                        "activos":  "PAGS",
+                                        "por_que":  "Primer control de la guía recortada y de la recompra."
+                                    }
+                                ],
+                     "limites":  "El informe se terminó pasadas las 9:30, levemente fuera de hora. No encontré el precio del AL30D del miércoles 2 ni del jueves 3: el tablero lo sigue mostrando al martes 1. El Merval del jueves (81.288, -2,7 %) es de Infobae; La Nación daba 81.343 (-2,6 %) a media tarde. El script registra el USD/BRL del jueves en 5,6065 (+0,3 %), mientras los medios dan un cierre del dólar comercial de R$ 5,6864 (+1,77 %); el texto usa el de los medios y la diferencia probablemente se deba al horario de la cotización que toma el script. El mayorista del script llega solo al miércoles 2; el $ 1.618 del jueves es de Infobae y La Nación. El blue del jueves figura en $ 1.665 en el script y en $ 1.655 en Infobae; el CCL varía entre $ 1.741,67 y $ 1.756,32 según la fuente y la hora. La fecha del anuncio fiscal brasileño no es firme (viernes 4 según BPMoney, lunes 7 según Agenda do Poder) y los montos difieren entre R$ 70.000 y R$ 80.000 millones según el medio. No encontré noticias propias de PAGS ni NU; un titular de MarketScreener sobre una inversión de Nu en México no lo pude verificar y quedó afuera. El informe se publicó antes del payroll, así que no incluye su resultado ni la apertura argentina del viernes. Las fechas del IPC, el FMI, la asunción de Lula y los balances del cuarto trimestre no están confirmadas oficialmente."
                  }
              ]
 }
