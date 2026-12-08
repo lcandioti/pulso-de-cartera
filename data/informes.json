@@ -4793,6 +4793,234 @@
                                     }
                                 ],
                      "limites":  "El informe se terminó pasadas las 9:30, levemente fuera de hora. No encontré el precio del AL30D del miércoles 2 ni del jueves 3: el tablero lo sigue mostrando al martes 1. El Merval del jueves (81.288, -2,7 %) es de Infobae; La Nación daba 81.343 (-2,6 %) a media tarde. El script registra el USD/BRL del jueves en 5,6065 (+0,3 %), mientras los medios dan un cierre del dólar comercial de R$ 5,6864 (+1,77 %); el texto usa el de los medios y la diferencia probablemente se deba al horario de la cotización que toma el script. El mayorista del script llega solo al miércoles 2; el $ 1.618 del jueves es de Infobae y La Nación. El blue del jueves figura en $ 1.665 en el script y en $ 1.655 en Infobae; el CCL varía entre $ 1.741,67 y $ 1.756,32 según la fuente y la hora. La fecha del anuncio fiscal brasileño no es firme (viernes 4 según BPMoney, lunes 7 según Agenda do Poder) y los montos difieren entre R$ 70.000 y R$ 80.000 millones según el medio. No encontré noticias propias de PAGS ni NU; un titular de MarketScreener sobre una inversión de Nu en México no lo pude verificar y quedó afuera. El informe se publicó antes del payroll, así que no incluye su resultado ni la apertura argentina del viernes. Las fechas del IPC, el FMI, la asunción de Lula y los balances del cuarto trimestre no están confirmadas oficialmente."
+                 },
+                 {
+                     "fecha":  "2026-12-07",
+                     "cierre":  "2026-12-04",
+                     "generado":  "2026-12-07T23:45:00-03:00",
+                     "tono":  "Neutral",
+                     "titular":  "El empleo débil de EE. UU. bajó el riesgo país argentino a 923 y salvó la semana, pero Brasil siguió sin encontrar alivio: el ajuste fiscal que llegó el lunes convenció a medias y además le sube impuestos a los bancos",
+                     "resumen":  "El viernes 4 la cartera se partió en dos: en Argentina el riesgo país cayó de 984 a 923, el Merval subió 2,5 % a 83.318 y GGAL ganó 4,0 % en Nueva York, mientras en Brasil EWZ bajó 0,7 % a US$ 31,15, PAGS 1,5 % a US$ 7,86 y NU 1,4 % a US$ 11,99 con el paquete fiscal postergado (script, Infobae). El disparador común fue el payroll: EE. UU. perdió 6.000 empleos en noviembre contra unos 90.000 esperados, y el Treasury a 10 años bajó a 5,02 % aunque el S\u0026P 500 cayó 1,5 % por tecnología (script, CNBC). El lunes 7 Brasil presentó por fin su ajuste, con unos R$ 100.000 millones para 2027 entre recortes e ingresos, pero el Ibovespa cayó 0,83 % y el dólar apenas bajó a R$ 5,69; en Argentina, con rueda corta, el riesgo país volvió a 942. Mi lectura: el alivio global por tasas ayuda más a la deuda argentina que a las acciones brasileñas, que siguen esperando una prueba de que el ajuste se aprueba.",
+                     "puntos":  [
+                                    {
+                                        "titulo":  "Un mal dato de empleo en EE. UU. fue buena noticia para los bonos argentinos",
+                                        "texto":  "Hecho: el payroll de noviembre dio -6.000 empleos y el Treasury a 10 años bajó de 5,08 % a 5,02 % (script, CNBC). El mismo día el riesgo país cayó 61 puntos, a 923, y los Globales cortos subieron hasta 2,8 % en la semana según PPI citado por Infobae. Interpreto el mecanismo así: cuando baja la tasa libre de riesgo en dólares, baja el costo de refinanciar los vencimientos de enero y los inversores vuelven a buscar rendimiento en deuda emergente. Ojo: el S\u0026P 500 cayó 1,5 % y el VIX subió a 21,7, así que no fue un día de apetito por riesgo en general, sino de tasas. Si la Fed sube igual el miércoles 9 con un tono duro, este alivio puede revertirse."
+                                    },
+                                    {
+                                        "titulo":  "Brasil: el ajuste llegó, pero el mercado no lo compró del todo",
+                                        "texto":  "Hecho: el lunes 7 el Gobierno presentó una PEC, un proyecto de ley y un decreto con R$ 78.400 millones de contención de gasto y R$ 22.000 millones de ingresos para 2027, un tope de 1,8 % real al crecimiento del gasto cuando la deuda sube, y recortes de 30 % en enmiendas parlamentarias (Jornal + Extrema, Última Hora). Aun así el Ibovespa cayó 0,83 % y el dólar cerró en R$ 5,69 tras bajar más de 1 % en la rueda (G1 vía Dourados News). Mi lectura: el mercado duda de que el Congreso lo apruebe entero y este año, y una parte del esfuerzo viene de impuestos y no de gasto obligatorio. Un avance rápido de la PEC en el Senado cambiaría la lectura."
+                                    },
+                                    {
+                                        "titulo":  "La suba de impuestos a los bancos toca directo a las fintech de la cartera",
+                                        "texto":  "Hecho: el paquete sube la CSLL de las instituciones financieras de 20 % a 25 %, y las acciones de bancos cayeron el lunes (Última Hora, Dourados News). Las notas no aclaran si alcanza a fintechs e instituciones de pago. Interpreto que es un riesgo concreto para PAGS (que tiene licencia bancaria por PagBank) y en parte para NU, porque un impuesto más alto sobre la ganancia baja la rentabilidad sobre el patrimonio que el mercado les paga. Además, el viernes ambas cayeron el doble que EWZ. El Investor Day de Nu (martes 8) es la primera ocasión para que una de las dos cuantifique el efecto."
+                                    }
+                                ],
+                     "noche":  "Después del cierre del viernes pasó lo más importante del período. El lunes 7 Brasil anunció su ajuste fiscal (ver puntos): el Ibovespa cerró en 168.867 (-0,83 %) y el dólar en R$ 5,6913 (-0,30 %), con los bancos en baja por la suba de la CSLL (G1 vía Dourados News). El boletín Focus del lunes mantuvo la Selic esperada para fin de 2026 en 13,75 % y subió levemente la inflación de 2026 a 5,18 %. En Argentina el lunes fue día no laborable: hubo negociación con liquidación el miércoles 9 y el riesgo país subió a 942 por la tarde, con Edenor -3,7 % y Supervielle -2,2 % en Nueva York (El Litoral). El martes 8 es feriado y el mercado local no opera. No encontré noticias propias de PAGS ni NU durante el fin de semana. Estos movimientos del lunes no figuran todavía en el gráfico del tablero, que llega al viernes 4.",
+                     "activos":  [
+                                     {
+                                         "id":  "EWZ",
+                                         "pais":  "Brasil",
+                                         "nombre":  "EWZ",
+                                         "impacto":  "Adverso",
+                                         "que_paso":  "Bajó 0,7 % el viernes 4 a US$ 31,15 (script), con el Ibovespa -0,25 % a 170.285 y el dólar cerca de R$ 5,71 (+0,4 %) por la postergación del paquete fiscal (Money Times, TV Sim). En la semana el Ibovespa perdió 3,56 %. El lunes 7 el índice cayó otro 0,83 %, aunque el real se apreció levemente.",
+                                         "lectura":  "El viernes cayó menos que el S\u0026P 500 (-1,5 %), así que buena parte del golpe fue global. El lunes, en cambio, el factor fue local: el ajuste no alcanzó para revertir la tendencia. Interpreto que el mercado quiere ver votos, no anuncios.",
+                                         "vigilar":  "El trámite de la PEC en el Senado y la decisión del Copom del miércoles 9."
+                                     },
+                                     {
+                                         "id":  "PAGS",
+                                         "pais":  "Brasil",
+                                         "nombre":  "PagBank",
+                                         "impacto":  "Adverso",
+                                         "que_paso":  "Cayó 1,5 % a US$ 7,86 el viernes (script). La única novedad propia es una baja de recomendación de Zacks a fines de noviembre o principios de diciembre (Defense World); no encontré hechos relevantes de la empresa.",
+                                         "lectura":  "Encadena otra rueda peor que EWZ. Mi lectura: suma tres presiones, la tasa local alta, una economía que se enfría y ahora la propuesta de subir la CSLL a instituciones financieras, que podría alcanzarla por su licencia bancaria. Esto último no está confirmado.",
+                                         "vigilar":  "Si la suba de la CSLL incluye a bancos digitales e instituciones de pago, y la fecha de corte del dividendo (14 de diciembre)."
+                                     },
+                                     {
+                                         "id":  "NU",
+                                         "pais":  "Brasil",
+                                         "nombre":  "Nu Holdings",
+                                         "impacto":  "Adverso",
+                                         "que_paso":  "Bajó 1,4 % a US$ 11,99 el viernes (script), debajo de US$ 12. No encontré noticias propias verificables; el Investor Day en Nueva York sigue previsto para el martes 8.",
+                                         "lectura":  "Cayó el doble que EWZ sin causa propia: interpreto que pesa la misma sensibilidad a la tasa brasileña que PAGS, más el riesgo impositivo para el sector financiero. Su crecimiento en México y Colombia es el contrapeso.",
+                                         "vigilar":  "Metas de rentabilidad y mora en el Investor Day, y cualquier comentario sobre el efecto de la CSLL."
+                                     },
+                                     {
+                                         "id":  "MERVAL",
+                                         "pais":  "Argentina",
+                                         "nombre":  "Merval",
+                                         "impacto":  "Favorable",
+                                         "que_paso":  "Subió 2,5 % a 83.318 el viernes 4 (script, dato de Infobae), +1,9 % en dólares. En Nueva York GGAL pasó de US$ 26,32 a US$ 27,37 (+4,0 %) y YPF de US$ 32,48 a US$ 33,25 (+2,4 %) (script); Supervielle ganó 8,8 % y Macro 4,3 % (Infobae). En la semana el Merval cerró -0,7 % en pesos. El lunes 7 los ADR cerraron mayoritariamente en baja.",
+                                         "lectura":  "Rebotó con Wall Street en baja: el factor fue local y de tasas, porque la baja del riesgo país abarata el costo de capital, sobre todo de los bancos. ARGT subió solo 0,3 % (script), lo que muestra que el rebote se concentró en financieras. Sigue -32 % en dólares en el año según Infobae.",
+                                         "vigilar":  "La reapertura del miércoles 9 y si las acciones sostienen el rebote con el riesgo país otra vez arriba de 940."
+                                     },
+                                     {
+                                         "id":  "TC",
+                                         "pais":  "Argentina",
+                                         "nombre":  "Tipo de cambio",
+                                         "impacto":  "Neutral",
+                                         "que_paso":  "El mayorista cerró el viernes en $ 1.619 según el script y en $ 1.621 según Infobae, nuevo máximo nominal; el Banco Nación en $ 1.645. El CCL figura en $ 1.749,1 y el blue en $ 1.660 (script). El BCRA compró US$ 30 millones el viernes y US$ 241 millones en la semana; las reservas cerraron en US$ 49.251 millones (Infobae).",
+                                         "lectura":  "Depreciación lenta y brecha debajo de 10 %: no hay tensión. Mi lectura: el dato a seguir es el de las tasas en pesos, que treparon (caución hasta 25,5 %) por la absorción del Tesoro y la demanda estacional de diciembre; eso sostiene al peso pero enfría la actividad.",
+                                         "vigilar":  "Las compras del BCRA y las tasas en pesos en la segunda quincena de diciembre."
+                                     },
+                                     {
+                                         "id":  "BONOS",
+                                         "pais":  "Argentina",
+                                         "nombre":  "Bonos y riesgo país",
+                                         "impacto":  "Favorable",
+                                         "que_paso":  "El riesgo país bajó de 984 a 923 el viernes 4 (script), -37 puntos en la semana, su mayor caída semanal desde octubre de 2025 según Ámbito. Los Globales cortos subieron hasta 2,8 % en la semana; los bonos en ley argentina cedieron 0,4 % en promedio (Infobae citando PPI). El lunes 7 volvió a 942 (El Litoral). No encontré el precio del AL30D posterior al 1 de diciembre.",
+                                         "lectura":  "El driver fue la baja de los Treasuries, no una novedad local. Interpreto que el mercado sigue comprando la deuda corta (pago de enero cubierto) y desconfía de los tramos posteriores a 2028, donde Infobae ubica la prima política. El rebote del lunes hacia 942 muestra que sin novedades propias el piso es frágil.",
+                                         "vigilar":  "La Fed del miércoles 9, el directorio del FMI y cualquier anuncio de financiamiento antes del pago del 9 de enero."
+                                     }
+                                 ],
+                     "noticias":  [
+                                      {
+                                          "region":  "Argentina",
+                                          "activos":  "Bonos, riesgo país, Merval",
+                                          "impacto":  "Favorable",
+                                          "titulo":  "El riesgo país se hundió a 923 y los ADR bancarios rebotaron hasta 8,8 % mientras Wall Street caía",
+                                          "lectura":  "Es el movimiento más favorable de la semana para la parte argentina de la cartera; el impulso vino de la baja de tasas en EE. UU.",
+                                          "medio":  "Infobae",
+                                          "url":  "https://www.infobae.com/economia/2026/12/04/jornada-financiera-el-riesgo-pais-bajo-con-fuerza-y-las-acciones-argentinas-rebotaron-hasta-8-en-wall-street/"
+                                      },
+                                      {
+                                          "region":  "Brasil",
+                                          "activos":  "EWZ, PAGS, NU",
+                                          "impacto":  "Neutral",
+                                          "titulo":  "Brasil presentó su ajuste: tope al gasto de 1,8 % real, recortes de enmiendas y más impuestos a bancos y big techs",
+                                          "lectura":  "Es el anuncio que el mercado esperaba hace dos semanas; su efecto dependerá de que el Congreso lo apruebe sin diluirlo.",
+                                          "medio":  "Jornal + Extrema",
+                                          "url":  "https://jornalmaisextrema.com.br/2026/12/07/pacote-fiscal-preve-limite-para-gastos-aumento-de-impostos-e-corte-de-emendas/"
+                                      },
+                                      {
+                                          "region":  "Brasil",
+                                          "activos":  "PAGS, NU",
+                                          "impacto":  "Adverso",
+                                          "titulo":  "El paquete eleva la CSLL de las instituciones financieras de 20 % a 25 %",
+                                          "lectura":  "Toca la rentabilidad del sector financiero; queda por confirmar si incluye a las fintech de la cartera.",
+                                          "medio":  "Última Hora News",
+                                          "url":  "https://ultimahoranews.com.br/pacote-fiscal-preve-aperto-em-limite-de-gastos-e-tributos-a-bancos"
+                                      },
+                                      {
+                                          "region":  "Brasil",
+                                          "activos":  "EWZ, PAGS, NU",
+                                          "impacto":  "Adverso",
+                                          "titulo":  "La Bolsa brasileña cayó 0,83 % y el dólar cedió apenas a R$ 5,69 tras conocerse el ajuste",
+                                          "lectura":  "Respuesta tibia: el mercado duda del trámite legislativo y los bancos pagaron la suba de impuestos.",
+                                          "medio":  "Dourados News (con G1)",
+                                          "url":  "https://www.douradosnews.com.br/noticias/economia/2026/12/07/dolar-reduz-queda-e-fecha-a-r-569-apos-pacote-fiscal-ibovespa-cai.html"
+                                      },
+                                      {
+                                          "region":  "Global",
+                                          "activos":  "Bonos, EWZ, NU",
+                                          "impacto":  "Favorable",
+                                          "titulo":  "EE. UU. perdió 6.000 empleos en noviembre y los Treasuries bajaron hacia 5 %",
+                                          "lectura":  "Baja el costo de financiamiento en dólares para emergentes, aunque no alcanza para frenar la suba de la Fed esperada para el miércoles.",
+                                          "medio":  "CNBC",
+                                          "url":  "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
+                                      },
+                                      {
+                                          "region":  "Brasil",
+                                          "activos":  "EWZ, PAGS, NU",
+                                          "impacto":  "Adverso",
+                                          "titulo":  "El Ibovespa cerró la semana con -3,56 % y el dólar cerca de R$ 5,70 por la demora del paquete fiscal",
+                                          "lectura":  "Resume la peor semana de la pata brasileña desde noviembre; el viernes la caída fue moderada pero se sumó a cuatro bajas seguidas.",
+                                          "medio":  "TV Sim",
+                                          "url":  "https://tvsimbrasil.com.br/brasil/economia/noticia/2026/12/04/dolar-sobe-bolsa-cai-pacote-fiscal-adiado"
+                                      },
+                                      {
+                                          "region":  "Argentina",
+                                          "activos":  "Tipo de cambio, reservas, bonos",
+                                          "impacto":  "Neutral",
+                                          "titulo":  "Balance semanal: el BCRA compró US$ 241 millones, las reservas subieron a US$ 49.251 millones y las tasas en pesos treparon",
+                                          "lectura":  "Las reservas ayudan a la lectura de pago de enero; las tasas altas en pesos son el costo de sostener el tipo de cambio.",
+                                          "medio":  "Infobae",
+                                          "url":  "https://www.infobae.com/economia/2026/12/05/semana-financiera-el-riesgo-pais-bajo-tras-varias-ruedas-de-tension-el-dolar-siguio-firme-y-las-acciones-rebotaron-al-cierre/"
+                                      },
+                                      {
+                                          "region":  "Argentina",
+                                          "activos":  "Bonos, riesgo país, Merval",
+                                          "impacto":  "Adverso",
+                                          "titulo":  "En una rueda corta por el día no laborable, el riesgo país volvió a 942 y los ADR cayeron",
+                                          "lectura":  "Devuelve parte de la mejora del viernes; con el feriado del martes, el mercado local recién vuelve a operar normalmente el miércoles 9.",
+                                          "medio":  "El Litoral",
+                                          "url":  "https://www.ellitoral.com/economia/riesgo-pais-wall-street-acciones-argentinas-adr-edenor-byma-dolar-mep-contado-liquidacion_0_xIBbLCdspx.html"
+                                      }
+                                  ],
+                     "agenda":  [
+                                    {
+                                        "fecha":  "2026-12-08",
+                                        "evento":  "Investor Day de Nu Holdings en Nueva York",
+                                        "activos":  "NU",
+                                        "por_que":  "Confirmado por la empresa; puede dar metas de crecimiento, rentabilidad y mora, y una primera lectura sobre la suba de la CSLL."
+                                    },
+                                    {
+                                        "fecha":  "2026-12-09",
+                                        "evento":  "Decisión del Copom (reunión del 8 y 9 de diciembre)",
+                                        "activos":  "EWZ, PAGS, NU",
+                                        "por_que":  "El Focus espera la Selic en 13,75 %; importa cómo evalúa el ajuste fiscal y si abre la puerta a recortes en 2027."
+                                    },
+                                    {
+                                        "fecha":  "2026-12-09",
+                                        "evento":  "Decisión de la Fed (reunión del 8 y 9 de diciembre)",
+                                        "activos":  "EWZ, PAGS, NU, bonos",
+                                        "por_que":  "Se esperaba una suba; tras el payroll negativo, el tono de la conferencia define si sigue la baja de los Treasuries."
+                                    },
+                                    {
+                                        "fecha":  "2026-12-09",
+                                        "evento":  "Reapertura plena del mercado argentino tras el feriado del 8",
+                                        "activos":  "Merval, bonos, tipo de cambio",
+                                        "por_que":  "Ahí se liquidan las operaciones del lunes y se verá si el riesgo país sostiene la zona de 920-940."
+                                    },
+                                    {
+                                        "fecha":  "2026-12-14",
+                                        "evento":  "Fecha de corte del dividendo de PagBank (US$ 0,26 por acción); pago el 30 de diciembre",
+                                        "activos":  "PAGS",
+                                        "por_que":  "Confirmado por la empresa con el balance del tercer trimestre."
+                                    },
+                                    {
+                                        "fecha":  "2026-12-15",
+                                        "evento":  "IPC de noviembre (INDEC) y licitación del Tesoro (fecha estimada)",
+                                        "activos":  "Merval, bonos, tipo de cambio",
+                                        "por_que":  "Dirá si la suba del mayorista pasa a precios y si el Tesoro sigue absorbiendo pesos."
+                                    },
+                                    {
+                                        "fecha":  "2026-12-15",
+                                        "evento":  "Directorio del FMI: tercera revisión y desembolso de unos US$ 900 millones (fecha estimada: mediados de diciembre)",
+                                        "activos":  "Bonos, reservas, riesgo país",
+                                        "por_que":  "Es parte de los dólares contados para enero; un atraso agrandaría el faltante."
+                                    },
+                                    {
+                                        "fecha":  "2026-12-18",
+                                        "evento":  "Votación de la PEC del ajuste fiscal en el Congreso de Brasil (fecha estimada: el Gobierno busca aprobarla este año)",
+                                        "activos":  "EWZ, PAGS, NU",
+                                        "por_que":  "Es la prueba que el mercado está esperando; una versión diluida reforzaría la presión sobre el real."
+                                    },
+                                    {
+                                        "fecha":  "2027-01-05",
+                                        "evento":  "Inicio del nuevo mandato de Lula (fecha estimada)",
+                                        "activos":  "EWZ, PAGS, NU",
+                                        "por_que":  "Desde ahí el mercado medirá si las promesas fiscales se cumplen."
+                                    },
+                                    {
+                                        "fecha":  "2027-01-09",
+                                        "evento":  "Vencimiento de Globales y Bonares, unos US$ 4.400 millones (el AL30 paga el 11 de enero según Rava)",
+                                        "activos":  "AL30D, Globales, riesgo país",
+                                        "por_que":  "Primer pago grande de 2027; el mercado quiere ver con qué dólares se paga."
+                                    },
+                                    {
+                                        "fecha":  "2027-02-24",
+                                        "evento":  "Balance del cuarto trimestre de Nu Holdings (fecha estimada)",
+                                        "activos":  "NU",
+                                        "por_que":  "Mostrará si la mora sube con una economía que se contrae."
+                                    },
+                                    {
+                                        "fecha":  "2027-02-26",
+                                        "evento":  "Balance del cuarto trimestre de PagBank (fecha estimada)",
+                                        "activos":  "PAGS",
+                                        "por_que":  "Primer control de la guía recortada y de la recompra."
+                                    }
+                                ],
+                     "limites":  "El informe se generó fuera de hora, cerca de las 23:45 del lunes 7, y no estuvo listo antes de las 9:30. Por eso incluye noticias del lunes 7 (anuncio fiscal en Brasil, rueda corta en Argentina), pero las cotizaciones del tablero llegan al viernes 4, porque el script excluye la fecha de hoy; las cifras del lunes salen de los medios. No encontré el precio del AL30D posterior al 1 de diciembre: el tablero lo sigue mostrando a esa fecha. El Merval del viernes (83.318) es de Infobae; Perfil daba 83.106. El script registra el USD/BRL del viernes en 5,6934 y su variación frente al jueves (+1,55 %) está inflada porque el dato del jueves del script (5,6065) no coincidía con los medios (5,6864); los medios dan un cierre de R$ 5,708 (+0,4 %). El mayorista del viernes es $ 1.619,08 en el script y $ 1.621 en Infobae. El impacto fiscal del paquete brasileño difiere según la fuente (R$ 100.000 millones totales para 2027, o R$ 78.400 millones de gasto más R$ 22.000 millones de ingresos), y las notas no aclaran si la suba de la CSLL alcanza a fintechs e instituciones de pago. No encontré el cierre del lunes del S\u0026P 500 ni de las tasas DI. La fecha de votación de la PEC, el IPC, el FMI, la asunción de Lula y los balances del cuarto trimestre no están confirmadas oficialmente."
                  }
              ]
 }
