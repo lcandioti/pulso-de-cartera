@@ -5246,6 +5246,228 @@
                                     }
                                 ],
                      "limites":  "El informe se generó cerca de las 12:15 del miércoles 9, después de las 9:30 previstas, y no hubo informe el martes 8. Por eso cubre el lunes 7 y el martes 8; las noticias del lunes que ya figuraban en el informe anterior se resumen. El Merval del lunes 7 (81.856) es de Rava citado por Perfil; Infobae da 81.888 (-1,7 %). No encontré el precio del AL30D posterior al 1 de diciembre: el tablero lo sigue mostrando a esa fecha. El script registra el USD/BRL del martes en 5,7726 (+1,8 % frente a 5,6706 del lunes), pero los medios dan un cierre de R$ 5,724-5,7246 (+0,53 % a +0,58 %); uso el dato de los medios en el texto. El último mayorista del script es del viernes 4 ($ 1.619); los valores posteriores salen de Perfil y Ámbito, este último en vivo. Las compras del BCRA de la semana y las reservas son aproximadas a partir de notas del 3 al 5 de diciembre; no encontré el dato del lunes 7. El riesgo país de la mañana del 9 (Ámbito habla de un nivel debajo de 900) no tiene cifra precisa. No encontré noticias propias de PAGS ni precisión sobre si la suba de la CSLL alcanza a fintechs. La recompra de deuda mencionada por Milei no está confirmada oficialmente. Las fechas de la PEC, el IPC, el FMI, la asunción de Lula y los balances del cuarto trimestre no están confirmadas."
+                 },
+                 {
+                     "fecha":  "2026-12-10",
+                     "cierre":  "2026-12-09",
+                     "generado":  "2026-12-10T18:50:00-03:00",
+                     "tono":  "Neutral",
+                     "titular":  "La Superquarta le dio a la cartera su mejor rueda en semanas, con NU +8,5 % por la recompra y el Merval +2,3 %, pero el alivio en Brasil duró un día: el Congreso diluyó el ajuste y hoy el real volvió a caer",
+                     "resumen":  "El miércoles 9 todo lo que tiene la cartera subió salvo la deuda argentina: NU ganó 8,5 % a US$ 13,03 con el inicio de su recompra de hasta US$ 2.000 millones, EWZ 1,6 % a US$ 31,18, el Merval 2,3 % a 83.701 y GGAL 1,8 % a US$ 27,26, mientras el riesgo país subió de 898 a 911 (script, Rava). La Fed subió la tasa 0,25 punto a 4,00 %-4,25 % y anticipó dos subas más en 2027, y el Copom mantuvo la Selic en 13,75 % sin dar pistas (Infobae, InfoMoney). Mi lectura: el mercado ya esperaba la suba de la Fed, por eso las acciones aguantaron, pero un sendero de tasas más altas en EE. UU. es justamente lo que le pone techo a los bonos argentinos y al real. Hoy jueves, mientras se escribía este informe, Brasil devolvió todo: el Ibovespa cayó 1,51 % y el dólar subió a R$ 5,78 porque el Congreso recortó el alcance del ajuste fiscal.",
+                     "puntos":  [
+                                    {
+                                        "titulo":  "La Fed subió como se esperaba, pero su mensaje para 2027 es lo que pesa sobre los bonos",
+                                        "texto":  "Hecho: la Fed llevó la tasa a 4,00 %-4,25 % por unanimidad y la mediana de sus proyecciones prevé al menos dos subas más en 2027 (Infobae, CNBC). El S\u0026P 500 cerró prácticamente plano (+0,01 %), el VIX bajó a 20,7 y el Treasury a 10 años quedó en 4,94 %, desde 5,00 % (script). Mi lectura: lo que movió a la deuda argentina no fue la suba en sí sino el sendero: si el costo del dinero en dólares sigue subiendo el año que viene, el inversor le exige más a un emisor como Argentina, y por eso el riesgo país volvió a 911 aun con el Treasury en baja. Hoy Wall Street cayó con fuerza al digerir ese mensaje (InfoMoney). Cambiaría esta lectura un dato de inflación de EE. UU. que baje con claridad y reabra la discusión de recortes."
+                                    },
+                                    {
+                                        "titulo":  "Brasil: un día de alivio con la Fed y el Copom, y otra vez el fiscal al frente",
+                                        "texto":  "Hecho: el miércoles el Ibovespa subió 0,23 % a 168.112, su primera alta de diciembre, y el dólar bajó a R$ 5,68-5,69 (script, InfoMoney, Metro News); el Copom mantuvo la Selic en 13,75 %, con un comunicado casi idéntico al anterior y una proyección de inflación que sube a 3,6 % (Suno, SpaceMoney). Hoy el Ibovespa cayó 1,51 % a 165.566, séptima baja en ocho ruedas, el dólar subió 1,69 % a R$ 5,782 y los DI subieron en toda la curva: el Senado aprobó la PEC del ajuste pero redujo el recorte de enmiendas parlamentarias de 30 % a 10 %, y la Cámara aprobó la parte recaudatoria con menos impacto que el previsto (InfoMoney). Interpreto que el mercado distingue entre recaudar más y gastar menos: sin lo segundo, el Banco Central no tiene margen para bajar la Selic, y eso encarece el fondeo de PAGS y NU y deprime a EWZ medido en dólares."
+                                    },
+                                    {
+                                        "titulo":  "En Argentina las acciones se despegaron de los bonos",
+                                        "texto":  "Hecho: tras el feriado, el Merval subió 2,3 % a 83.701 (Rava) y 3,1 % medido en CCL, mientras el riesgo país subió 13 puntos a 911 (Infobae, script). El AL30D cerró en US$ 51,21, 4 % arriba del 1 de diciembre (Rava). El mayorista marcó un máximo nominal de $ 1.625 y el BCRA compró US$ 65 millones, su mayor compra de diciembre (Infobae, C5N). Interpreto que las acciones recuperaron la caída de la rueda sin liquidación del lunes y que la deuda ya había hecho su recorrido el martes, cuando el riesgo país bajó 53 puntos con la idea de una recompra. Hoy el Merval volvía a subir cerca de 1,4 % según Rava, a contramano de Brasil: por ahora el factor local argentino no está sufriendo el contagio fiscal brasileño."
+                                    }
+                                ],
+                     "noche":  "Después del cierre del miércoles el Copom confirmó la Selic en 13,75 % (18:30) y en Brasil se aprobaron dos piezas del paquete fiscal con recortes: el texto base de la ley de recaudación en Diputados y la PEC en el Senado con menos ajuste sobre enmiendas (InfoMoney). Este informe se generó a las 18:50 del jueves, así que también registra la rueda de hoy, que todavía no figura en el tablero: el Ibovespa cayó 1,51 % a 165.566, el dólar subió 1,69 % a R$ 5,782, el índice de BDR bajó 1,20 % y Wall Street cayó con amplitud tras el mensaje de la Fed, pese a un IPC de noviembre que mostró deflación mensual por energía (InfoMoney). En Argentina, el Merval subía alrededor de 1,4 % (84.849 a las 18:31 según Rava), el AL30D cotizaba en US$ 51,31 (+0,2 %) y el mayorista avanzaba a $ 1.628 (Rava, Infobae).",
+                     "activos":  [
+                                     {
+                                         "id":  "EWZ",
+                                         "pais":  "Brasil",
+                                         "nombre":  "EWZ",
+                                         "impacto":  "Adverso",
+                                         "que_paso":  "El miércoles subió de US$ 30,68 a US$ 31,18 (+1,6 %), con el Ibovespa +0,23 % a 168.112 y el real apreciándose (script, InfoMoney). Hoy el Ibovespa cayó 1,51 % y el dólar subió a R$ 5,782 (InfoMoney); no tengo el cierre de EWZ de hoy.",
+                                         "lectura":  "La suba del miércoles fue más moneda que acciones: EWZ subió siete veces más que el Ibovespa porque el real se fortaleció. Por la misma razón, la caída de hoy en dólares debería ser más fuerte que la del índice. Interpreto que el impacto neto del período es negativo, porque el factor que manda, el fiscal, empeoró.",
+                                         "vigilar":  "El IPCA de noviembre y el IBC-Br de mañana, y si el real pierde R$ 5,80."
+                                     },
+                                     {
+                                         "id":  "PAGS",
+                                         "pais":  "Brasil",
+                                         "nombre":  "PagBank",
+                                         "impacto":  "Neutral",
+                                         "que_paso":  "Subió apenas 0,4 % el miércoles, de US$ 7,76 a US$ 7,79 (script), muy por debajo de EWZ y NU. No encontré noticias propias de la empresa.",
+                                         "lectura":  "Interpreto que PAGS no captura el alivio porque su negocio depende de la tasa local y del consumo, y ni el Copom ni el fiscal dieron una señal de baja de tasas. Con la Selic quieta en 13,75 % y DI en alza hoy, su costo de fondeo no mejora.",
+                                         "vigilar":  "La fecha de corte del dividendo de US$ 0,26 el 14 de diciembre y el movimiento de los DI."
+                                     },
+                                     {
+                                         "id":  "NU",
+                                         "pais":  "Brasil",
+                                         "nombre":  "Nu Holdings",
+                                         "impacto":  "Favorable",
+                                         "que_paso":  "Subió 8,5 % el miércoles, de US$ 12,01 a US$ 13,03 (script), su mayor suba diaria desde el 13 de noviembre según Unusual Whales. La recompra de hasta US$ 2.000 millones, el doble del programa de junio, empezó a regir ese día (Yahoo Finance, Suno).",
+                                         "lectura":  "Es una noticia propia, no de mercado: subió cinco veces más que EWZ. Mi lectura: el martes el mercado había mirado más el 2027 difícil que las metas a 2031, y el miércoles pesó el comprador concreto que aparece con la recompra. Sigue expuesto al mismo Brasil que hoy cayó.",
+                                         "vigilar":  "Si la suba se sostiene después de la caída de hoy y la primera información sobre ejecución de la recompra."
+                                     },
+                                     {
+                                         "id":  "MERVAL",
+                                         "pais":  "Argentina",
+                                         "nombre":  "Merval",
+                                         "impacto":  "Favorable",
+                                         "que_paso":  "Subió 2,25 % a 83.701 el miércoles, frente a 81.856 del lunes (Rava; Infobae da 83.775). GGAL subió 1,8 % a US$ 27,26, YPF 2,3 % a US$ 33,32 y ARGT 0,8 % (script). Hoy subía cerca de 1,4 % a 84.849 (Rava, 18:31).",
+                                         "lectura":  "Recuperó la caída del lunes, cuando operó sin liquidación. Interpreto que es un rebote desde niveles castigados (pierde 31 % en dólares en el año según Infobae) más que una noticia nueva, y que no siguió a los bonos: la suba fue amplia, con energía y servicios públicos al frente.",
+                                         "vigilar":  "Si sostiene la suba con el riesgo país arriba de 900 y el IPC de noviembre."
+                                     },
+                                     {
+                                         "id":  "TC",
+                                         "pais":  "Argentina",
+                                         "nombre":  "Tipo de cambio",
+                                         "impacto":  "Neutral",
+                                         "que_paso":  "El mayorista subió a $ 1.624,4 (script; Infobae da $ 1.625, máximo nominal), el CCL a $ 1.755,2 y el blue a $ 1.675 (script). El BCRA compró US$ 65 millones, su mayor compra de diciembre, y las reservas brutas quedaron entre US$ 49.322 y 49.355 millones según la fuente (C5N, Infobae).",
+                                         "lectura":  "Suba gradual sin tensión: la brecha sigue cerca de 8 % y el mayorista está 23 % debajo del techo de la banda ($ 2.001,72). Interpreto que el BCRA aprovecha la demanda estacional de pesos para comprar sin frenar la suba del dólar, que en el año va por debajo de la inflación.",
+                                         "vigilar":  "El ritmo diario de compras del BCRA y si la suba del mayorista se acelera antes de fin de año."
+                                     },
+                                     {
+                                         "id":  "BONOS",
+                                         "pais":  "Argentina",
+                                         "nombre":  "Bonos y riesgo país",
+                                         "impacto":  "Adverso",
+                                         "que_paso":  "El riesgo país subió de 898 a 911 (+1,45 %) tras tocar 892 en la apertura (script, Infobae). El AL30D cerró en US$ 51,21 (Rava), contra US$ 49,21 del 1 de diciembre; no tengo los cierres intermedios. Hoy cotizaba en US$ 51,31.",
+                                         "lectura":  "Es el activo de la cartera más sensible a la señal de la Fed: un sendero de tasas en dólares más alto reduce el atractivo relativo de la deuda emergente. Interpreto que el movimiento es chico frente a la baja de 53 puntos del martes, y que la recompra que mencionó Milei sigue sin anuncio formal.",
+                                         "vigilar":  "Precisiones oficiales sobre la recompra, el directorio del FMI y el pago del 9 de enero."
+                                     }
+                                 ],
+                     "noticias":  [
+                                      {
+                                          "region":  "Brasil",
+                                          "activos":  "EWZ, PAGS, NU",
+                                          "impacto":  "Adverso",
+                                          "titulo":  "El Congreso recortó el ajuste fiscal: el Ibovespa cayó 1,51 % y el dólar saltó a R$ 5,78",
+                                          "lectura":  "Es el dato que más pesa para la parte brasileña: sin recorte de gasto creíble no hay baja de Selic, y la caída de hoy borra la mejora del miércoles.",
+                                          "medio":  "InfoMoney",
+                                          "url":  "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-10122026/"
+                                      },
+                                      {
+                                          "region":  "Brasil",
+                                          "activos":  "NU",
+                                          "impacto":  "Favorable",
+                                          "titulo":  "Nu subió 8 % en Nueva York con el inicio de su recompra de hasta US$ 2.000 millones",
+                                          "lectura":  "La única noticia propia y positiva del período; da soporte al precio, pero no cambia la exposición de NU a la tasa brasileña.",
+                                          "medio":  "Yahoo Finance",
+                                          "url":  "https://finance.yahoo.com/markets/stocks/articles/nu-holdings-stock-climbs-2-203847137.html"
+                                      },
+                                      {
+                                          "region":  "Global",
+                                          "activos":  "Bonos, EWZ, PAGS, NU",
+                                          "impacto":  "Adverso",
+                                          "titulo":  "La Fed subió la tasa a 4,00 %-4,25 % y sus proyecciones anticipan dos subas más en 2027",
+                                          "lectura":  "Encarece el dólar para los emergentes durante todo 2027; es el principal límite para que el riesgo país siga bajando.",
+                                          "medio":  "CNBC",
+                                          "url":  "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html"
+                                      },
+                                      {
+                                          "region":  "Brasil",
+                                          "activos":  "EWZ, PAGS, NU",
+                                          "impacto":  "Neutral",
+                                          "titulo":  "El Copom dejó la Selic en 13,75 % por unanimidad y pidió serenidad y cautela",
+                                          "lectura":  "Sin sorpresa, pero sin señal de baja: el costo de fondeo de las fintech sigue alto hasta bien entrado 2027.",
+                                          "medio":  "O Tempo",
+                                          "url":  "https://www.otempo.com.br/economia/2026/12/9/em-ultima-reuniao-do-ano-copom-mantem-taxa-selic-em-13-75"
+                                      },
+                                      {
+                                          "region":  "Argentina",
+                                          "activos":  "Merval, bonos, tipo de cambio",
+                                          "impacto":  "Neutral",
+                                          "titulo":  "Tras el feriado, el Merval ganó 2,3 % pero el riesgo país volvió a 911 con la Fed",
+                                          "lectura":  "Acciones y bonos fueron en direcciones opuestas: rebote local en las acciones, factor externo en la deuda.",
+                                          "medio":  "Infobae",
+                                          "url":  "https://www.infobae.com/economia/2026/12/09/suben-el-riesgo-pais-de-argentina-y-las-acciones-locales-mientras-el-mercado-espera-por-la-fed/"
+                                      },
+                                      {
+                                          "region":  "Argentina",
+                                          "activos":  "Tipo de cambio, reservas",
+                                          "impacto":  "Favorable",
+                                          "titulo":  "El BCRA hizo su mayor compra de diciembre y las reservas suben por tercer día",
+                                          "lectura":  "Suma dólares de cara a los vencimientos de enero; los montos siguen siendo chicos frente al pago de unos US$ 4.400 millones.",
+                                          "medio":  "C5N",
+                                          "url":  "https://www.c5n.com/economia/el-banco-central-concreto-su-mayor-compra-dolares-diciembre-y-las-reservas-netas-se-acercan-los-us10000-millones-n256611"
+                                      },
+                                      {
+                                          "region":  "Brasil",
+                                          "activos":  "EWZ",
+                                          "impacto":  "Favorable",
+                                          "titulo":  "El Ibovespa tuvo su primera suba de diciembre y el dólar bajó a R$ 5,68 después de la Fed",
+                                          "lectura":  "Mostró que, sin noticias fiscales, Brasil puede recuperar; duró una sola rueda.",
+                                          "medio":  "InfoMoney",
+                                          "url":  "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-09122026/"
+                                      },
+                                      {
+                                          "region":  "Global",
+                                          "activos":  "Bonos, EWZ",
+                                          "impacto":  "Neutral",
+                                          "titulo":  "Wall Street borró una caída de 1,4 % y cerró plana el día de la Fed",
+                                          "lectura":  "La reacción inicial fue tranquila; el ajuste llegó hoy, con caídas amplias en Nueva York y Europa.",
+                                          "medio":  "BNN Bloomberg",
+                                          "url":  "https://www.bnnbloomberg.ca/markets/2026/12/09/stocks-dip-modestly-after-the-us-federal-reserve-hikes-interest-rates-and-indicates-more-to-come/"
+                                      }
+                                  ],
+                     "agenda":  [
+                                    {
+                                        "fecha":  "2026-12-11",
+                                        "evento":  "IPCA de noviembre e IBC-Br de octubre en Brasil",
+                                        "activos":  "EWZ, PAGS, NU",
+                                        "por_que":  "Se espera IPCA de 0,35 % (InfoMoney); con la XP hablando de recesión técnica, un dato de inflación alto complicaría el dilema del Banco Central."
+                                    },
+                                    {
+                                        "fecha":  "2026-12-14",
+                                        "evento":  "Fecha de corte del dividendo de PagBank (US$ 0,26 por acción); pago el 30 de diciembre",
+                                        "activos":  "PAGS",
+                                        "por_que":  "Confirmado por la empresa con el balance del tercer trimestre."
+                                    },
+                                    {
+                                        "fecha":  "2026-12-15",
+                                        "evento":  "Minuta del Copom",
+                                        "activos":  "EWZ, PAGS, NU",
+                                        "por_que":  "Dirá cuánto pesa el fiscal en la decisión y si hay margen para bajar la Selic en 2027."
+                                    },
+                                    {
+                                        "fecha":  "2026-12-15",
+                                        "evento":  "IPC de noviembre (INDEC) y licitación del Tesoro (fecha estimada)",
+                                        "activos":  "Merval, bonos, tipo de cambio",
+                                        "por_que":  "Dirá si la suba del mayorista pasa a precios y si el Tesoro sigue absorbiendo pesos."
+                                    },
+                                    {
+                                        "fecha":  "2026-12-15",
+                                        "evento":  "Directorio del FMI: tercera revisión y desembolso de unos US$ 900 millones (fecha estimada: mediados de diciembre)",
+                                        "activos":  "Bonos, reservas, riesgo país",
+                                        "por_que":  "Es parte de los dólares contados para enero; un atraso agrandaría el faltante."
+                                    },
+                                    {
+                                        "fecha":  "2026-12-18",
+                                        "evento":  "Trámite final del paquete fiscal en el Congreso de Brasil (fecha estimada: el Gobierno busca cerrarlo antes del receso)",
+                                        "activos":  "EWZ, PAGS, NU",
+                                        "por_que":  "Después de los recortes de esta semana, el mercado mide cuánto ajuste de gasto queda en el texto final."
+                                    },
+                                    {
+                                        "fecha":  "2027-01-05",
+                                        "evento":  "Inicio del nuevo mandato de Lula (fecha estimada)",
+                                        "activos":  "EWZ, PAGS, NU",
+                                        "por_que":  "Desde ahí el mercado medirá si las promesas fiscales se cumplen."
+                                    },
+                                    {
+                                        "fecha":  "2027-01-09",
+                                        "evento":  "Vencimiento de Globales y Bonares, unos US$ 4.400 millones (el AL30 paga el 11 de enero según Rava)",
+                                        "activos":  "AL30D, Globales, riesgo país",
+                                        "por_que":  "Primer pago grande de 2027; el Gobierno dice tener los fondos y la eventual recompra se mediría contra este pago."
+                                    },
+                                    {
+                                        "fecha":  "2027-01-27",
+                                        "evento":  "Primera reunión del año de la Fed y del Copom (fecha estimada)",
+                                        "activos":  "Bonos, EWZ, PAGS, NU",
+                                        "por_que":  "Primera prueba del sendero de subas que proyectó la Fed y de la pausa del Copom."
+                                    },
+                                    {
+                                        "fecha":  "2027-02-24",
+                                        "evento":  "Balance del cuarto trimestre de Nu Holdings (fecha estimada)",
+                                        "activos":  "NU",
+                                        "por_que":  "Primera prueba de las metas del Investor Day y de la mora con una economía que se enfría."
+                                    },
+                                    {
+                                        "fecha":  "2027-02-26",
+                                        "evento":  "Balance del cuarto trimestre de PagBank (fecha estimada)",
+                                        "activos":  "PAGS",
+                                        "por_que":  "Primer control de la guía recortada y de la recompra."
+                                    }
+                                ],
+                     "limites":  "El informe se generó a las 18:50 del jueves 10, muy después de las 9:30 previstas; por eso el tablero muestra el cierre del miércoles 9 y la rueda de hoy aparece solo en el texto, con datos de InfoMoney y de Rava (el Merval y el AL30D de hoy son cotizaciones de la tarde, no cierres confirmados). No tengo los cierres de hoy de EWZ, PAGS, NU, GGAL, YPF ni del riesgo país. El Merval del 9 es de Rava (83.701,2); Infobae da 83.775 para el MSCI Merval. El AL30D del 9 (US$ 51,21) es de Rava; no encontré cierres entre el 2 y el 8 de diciembre, así que la comparación es contra el 1 de diciembre. El script registra el USD/BRL del martes en 5,7726, más alto que el cierre de los medios (R$ 5,724), por lo que muestra una baja de 1,5 % el miércoles; uso la variación de los medios (-0,57 % a -0,70 %, cierre R$ 5,678-5,684). El Ibovespa del 9 difiere entre fuentes (168.112 en el script y Metro News, 167.989 en SpaceMoney). Las reservas difieren: US$ 49.322 millones (C5N y otros) y US$ 49.355 millones (Infobae). El CCL difiere entre fuentes ($ 1.754 a $ 1.767); uso el del script. No encontré noticias propias de PAGS ni cambios de recomendación sobre NU. La recompra de deuda argentina sigue sin anuncio oficial. Las fechas del IPC, el FMI, el cierre del trámite fiscal en Brasil, la asunción de Lula, las reuniones de enero y los balances del cuarto trimestre no están confirmadas."
                  }
              ]
 }
