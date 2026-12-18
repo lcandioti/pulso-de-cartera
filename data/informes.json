@@ -6338,6 +6338,216 @@
                                     }
                                 ],
                      "limites":  "El informe se generó el miércoles 16 cerca de las 20:30, muy después de las 9:30 previstas, porque la tarea programada se ejecutó tarde. Por eso el texto menciona hechos de toda la rueda del miércoles, que el tablero no incorpora: el script excluye la fecha de hoy y las cifras cubren hasta el cierre del martes 15. Merval (89.235) y AL30D (50,98) salen del historial de Rava; Infobae informa 89.140 para el Merval. El riesgo país de cierre del martes es 947 en Infobae, Cronista y el script; MDZ informó 957 (no pude leer la nota, error 403). El cierre del miércoles en 877 sale de iProfesional, que en la misma nota menciona 914; otros medios dieron entre 899 y 914 durante la mañana. El mayorista del script ($ 1.628) y el CCL ($ 1.761,8) difieren de Infobae ($ 1.625 y $ 1.754); uso Infobae en el texto. El real del script (R$ 5,787, referencia de cierre) difiere del contado de Money Times (R$ 5,772). iProfesional cita a Bessent hablando de una renovación «en octubre»; las demás notas no lo mencionan y no pude aclararlo. No leí el comunicado oficial del FMI ni el mensaje de Bessent: los datos salen de la prensa. No encontré el Focus de esta semana ni los DI de cierre del martes. Un resumen parcial indicó que el paquete fiscal de Lula fue aprobado en el Congreso, pero no lo pude verificar en el texto, por eso no lo incluyo como hecho. No encontré noticias propias de PAGS ni de NU. Las fechas del ingreso del FMI, la asunción de Lula, el IPC de diciembre, la reunión de la Fed y los balances no están confirmadas."
+                 },
+                 {
+                     "fecha":  "2026-12-18",
+                     "cierre":  "2026-12-17",
+                     "generado":  "2026-12-18T10:30:00-03:00",
+                     "tono":  "Favorable",
+                     "titular":  "El jueves toda la cartera ganó, pero por razones distintas: la deuda argentina siguió bajando por dólares que ya entraron (riesgo país en 816 y reservas en máximos desde 2019), mientras Brasil subió de arrastre con Wall Street aunque su Banco Central acaba de confirmar tasa alta hasta agosto de 2027",
+                     "resumen":  "El jueves 17 la parte argentina tuvo su mejor rueda en semanas: el riesgo país bajó de 877 a 816 puntos, el AL30D subió 2,6 % a US$ 52,95, el Merval 3,6 % a 91.019 puntos y YPF 6,7 % a US$ 36,02 (Rava vía Examedia, script). El motor fue local y concreto: entraron US$ 845 millones del FMI y las reservas brutas llegaron a US$ 51.574 millones, el nivel más alto desde septiembre de 2019 (Infobae). En Brasil, EWZ subió 2,9 % a US$ 29,60, PAGS 2,0 % a US$ 7,57 y NU 2,6 % a US$ 12,64, con el Ibovespa +0,87 % y el real fortalecido, en un día en que el S\u0026P 500 saltó 3,2 % por los chips (script). Mi lectura: el día fue favorable, pero la suba brasileña vino de afuera y no cambia el fondo local, que el Informe de Política Monetaria del Banco Central de Brasil empeoró.",
+                     "puntos":  [
+                                    {
+                                        "titulo":  "Argentina: el riesgo país baja porque los dólares ya están, no porque se prometan",
+                                        "texto":  "Hecho: el riesgo país acumuló una baja de 131 puntos en dos ruedas, de 947 a 816, y el AL30D subió de US$ 50,98 el martes a US$ 52,95 el jueves (+3,9 %) (Rava, script). El jueves ingresó el desembolso del FMI, US$ 845 millones de los cerca de 900 aprobados, el BCRA compró US$ 36 millones por tercera rueda seguida y las reservas subieron US$ 1.326 millones en el día, ayudadas también por la suba del oro (Infobae, Ámbito). Interpreto que el mecanismo es la cobertura del pago de enero (unos US$ 4.378 millones): con más reservas y el swap renovado hasta octubre de 2027, el mercado le asigna menos probabilidad a un problema de caja y exige menos prima. Un matiz: Caputo aclaró en X que los fondos del swap son solo para el tipo de cambio y que una recompra de deuda iría por otro mecanismo, sin dar montos (Examedia). Cambiaría mi lectura que el BCRA vuelva a pasar varias ruedas sin comprar o que la recompra se diluya."
+                                    },
+                                    {
+                                        "titulo":  "Brasil subió por Wall Street y el real, no por su Banco Central",
+                                        "texto":  "Hecho: el Informe de Política Monetaria del BCB supone la Selic en 13,75 % al menos hasta agosto de 2027, recortó el crecimiento esperado para 2027 de 1,4 % a 0,7 % y advirtió riesgo de estanflación; proyecta una inflación a 12 meses de 6,05 % en febrero (InfoMoney vía Blog do Léo Barbosa). Aun así, el Ibovespa subió 0,87 % a 165.026, el dólar cayó 1,72 % a R$ 5,677 en el contado y los DI bajaron en toda la curva. Interpreto que el exterior pesó más: el S\u0026P 500 subió 3,19 %, el VIX bajó de 23,8 a 20,4 y el Brent saltó 4 %, lo que empujó a Petrobras (+3 %). EWZ (+2,9 %) subió más que el Ibovespa porque suma la apreciación del real. Un dato que relativiza: PAGS y NU subieron entre 2 % y 2,6 %, menos que el Nasdaq (+4,1 %); interpreto que el mercado sigue descontando que la tasa alta por más tiempo encarece su fondeo y presiona la mora."
+                                    },
+                                    {
+                                        "titulo":  "Afuera: euforia en acciones, pero las tasas largas de EE. UU. siguen subiendo",
+                                        "texto":  "Hecho: el rebote de Wall Street fue liderado por semiconductores (Nvidia +11,8 %), mientras el bono del Tesoro a 10 años subió de 4,895 % a 4,971 % (script, Portfolio Terminal). El BCE subió su tasa a 2,75 %, el Banco de Inglaterra la mantuvo por 5 a 4 y, según Reuters citado por el Fed Up Report, el mercado espera otra suba de la Fed en enero. Interpreto que para esta cartera es una divergencia a vigilar: acciones arriba con tasas largas en alza es un rebote apoyado en un sector, no un cambio en el costo de capital para emergentes. El petróleo en alza (Brent de US$ 86,18 a US$ 89,66) sí ayuda directamente a YPF y Petrobras, y la soja subió 1,4 %, favorable para el ingreso de dólares en Argentina."
+                                    }
+                                ],
+                     "noche":  "Después del cierre del jueves, Micron presentó un balance mejor que lo esperado pero su acción caía cerca de 5 % fuera de hora (Fed Up Report), lo que puede moderar el rebote de los chips de este viernes. No encontré cotizaciones ni noticias argentinas o brasileñas publicadas esta mañana. Hoy se paga la distribución semestral de EWZ (US$ 0,969 por cuota), que ya se había descontado del precio el 15. En Brasil se aprobó el jueves el Presupuesto 2027; una versión sin fuente identificada sobre un cambio de ministro de Hacienda no está confirmada y no la tomo como hecho. No encontré noticias propias de PAGS ni de NU.",
+                     "activos":  [
+                                     {
+                                         "id":  "EWZ",
+                                         "pais":  "Brasil",
+                                         "nombre":  "EWZ",
+                                         "impacto":  "Favorable",
+                                         "que_paso":  "Subió de US$ 28,78 a US$ 29,60 (+2,9 %) (script). El Ibovespa ganó 0,87 % a 165.026 puntos, segunda suba seguida, con Petrobras +3 % y Bradesco +2,1 % (script, Rio Times). El real se apreció: el contado cerró en R$ 5,677 (-1,72 %, InfoMoney vía Blog do Léo Barbosa); la referencia del script pasó de R$ 5,769 a R$ 5,726.",
+                                         "lectura":  "La suba del ETF en dólares es casi la suma del índice y la mejora del real, así que no hay una causa propia. Interpreto que fue un día de flujo global (S\u0026P 500 +3,2 %, petróleo +4 %) que tapó un Informe de Política Monetaria duro. El Ibovespa sigue 21 % debajo de su máximo de octubre (Rio Times).",
+                                         "vigilar":  "Si el real sostiene la mejora sin el viento de Wall Street y cómo reaccionan los DI al texto del Presupuesto 2027."
+                                     },
+                                     {
+                                         "id":  "PAGS",
+                                         "pais":  "Brasil",
+                                         "nombre":  "PagBank",
+                                         "impacto":  "Favorable",
+                                         "que_paso":  "Subió de US$ 7,42 a US$ 7,57 (+2,0 %) (script). No encontré noticias propias de la empresa; el dividendo de US$ 0,26 se paga el 30 de diciembre.",
+                                         "lectura":  "Acompañó al mercado, pero menos que el Nasdaq y que EWZ. Interpreto que la baja de los DI ayudó en el margen, aunque el BCB confirmó que la Selic seguiría en 13,75 % hasta al menos agosto, lo que mantiene caro el fondeo y la presión sobre la mora que la empresa ya señaló al recortar su guía.",
+                                         "vigilar":  "Los DI largos y cualquier dato de mora o crédito del sistema financiero brasileño."
+                                     },
+                                     {
+                                         "id":  "NU",
+                                         "pais":  "Brasil",
+                                         "nombre":  "Nu Holdings",
+                                         "impacto":  "Favorable",
+                                         "que_paso":  "Subió de US$ 12,32 a US$ 12,64 (+2,6 %) (script). No encontré noticias propias; sigue vigente la recompra de hasta US$ 2.000 millones anunciada el 8 de diciembre (Visno Invest).",
+                                         "lectura":  "Subió con el apetito por riesgo global, pero menos que el Nasdaq. Interpreto que la recompra le da un piso de demanda, mientras que la proyección de menor crecimiento en Brasil para 2027 pesa sobre la expectativa de mora, que en el tercer trimestre ya había subido.",
+                                         "vigilar":  "Si la Fed confirma una suba en enero y el VIX vuelve arriba de 25; ambos encarecen el capital para acciones de crecimiento emergentes."
+                                     },
+                                     {
+                                         "id":  "MERVAL",
+                                         "pais":  "Argentina",
+                                         "nombre":  "Merval",
+                                         "impacto":  "Favorable",
+                                         "que_paso":  "Subió 3,6 % a 91.019 puntos en pesos, después de caer 1,5 % el miércoles a 87.880 (Rava vía Examedia y RiesgoPaisHoy). Medido en dólares CCL subió 2,6 %. GGAL ganó 3,9 % a US$ 30,80, YPF 6,7 % a US$ 36,02 y ARGT 2,9 % a US$ 71,53 (script).",
+                                         "lectura":  "ARGT subió parecido al S\u0026P 500, pero YPF duplicó esa suba con el Brent en alza de 4 %: interpreto que el petróleo y la baja del riesgo país se sumaron. La toma de ganancias del miércoles fue una pausa y no un cambio de tendencia.",
+                                         "vigilar":  "Si las acciones sostienen la suba con un Wall Street más tranquilo, y la próxima referencia de actividad: RiesgoPaisHoy menciona una caída del PBI en el tercer trimestre."
+                                     },
+                                     {
+                                         "id":  "TC",
+                                         "pais":  "Argentina",
+                                         "nombre":  "Tipo de cambio",
+                                         "impacto":  "Favorable",
+                                         "que_paso":  "El mayorista cerró en $ 1.619 (+0,1 %), 24 % debajo del techo de la banda de $ 2.013 (Infobae; el script da $ 1.617,7). El blue bajó a $ 1.695 y el MEP a $ 1.647; el CCL quedó en $ 1.768 según Ámbito y Examedia, mientras el script da $ 1.746,7. El BCRA compró US$ 36 millones y las reservas brutas llegaron a US$ 51.574 millones (Infobae, Ámbito).",
+                                         "lectura":  "El tipo de cambio sigue calmo y las reservas suben, que es lo que el mercado de deuda quería ver. Interpreto que la calma también tiene un componente estacional (demanda de pesos de fin de año), así que la prueba real llega en enero. Ámbito estima reservas netas cerca de US$ 11.837 millones.",
+                                         "vigilar":  "Que el BCRA siga comprando después de cumplir la meta anual y la evolución del CCL frente al oficial."
+                                     },
+                                     {
+                                         "id":  "BONOS",
+                                         "pais":  "Argentina",
+                                         "nombre":  "Bonos y riesgo país",
+                                         "impacto":  "Favorable",
+                                         "que_paso":  "El riesgo país bajó de 877 a 816 puntos (-7 %), tras tocar 885 en la rueda (Rava, script). El AL30D subió 2,6 % a US$ 52,95; el GD35D 2,8 %, el GD46D 1,4 % y el GD30D 1,1 % (Rava vía Examedia).",
+                                         "lectura":  "Es la segunda baja fuerte seguida y deja al índice cerca del mínimo de noviembre (848). Interpreto que el mercado ya incorpora el swap y el FMI; para bajar mucho más necesita ver cómo se paga enero y si la recompra tiene montos. Que los Globales largos (GD35) suban más que los cortos indica que mejora también la visión de mediano plazo, no solo la del próximo pago.",
+                                         "vigilar":  "Un anuncio formal de recompra con monto y mecanismo, y el pago del 9 de enero."
+                                     }
+                                 ],
+                     "noticias":  [
+                                      {
+                                          "region":  "Argentina",
+                                          "activos":  "Bonos, riesgo país, Merval",
+                                          "impacto":  "Favorable",
+                                          "titulo":  "El riesgo país cae 61 puntos a 816 y el Merval gana 3,6 % con YPF a la cabeza",
+                                          "lectura":  "Confirma que el respaldo del FMI y el swap se están trasladando a precios; los bonos acumulan casi 4 % en dos ruedas.",
+                                          "medio":  "Examedia (nota de Río Negro)",
+                                          "url":  "https://www.examedia.com.ar/portada/post/88448516"
+                                      },
+                                      {
+                                          "region":  "Argentina",
+                                          "activos":  "Tipo de cambio, bonos, reservas",
+                                          "impacto":  "Favorable",
+                                          "titulo":  "Entra el desembolso del FMI y las reservas tocan el nivel más alto desde 2019",
+                                          "lectura":  "Son dólares efectivos para el pago de enero; baja la necesidad de que el Tesoro salga a comprar en el mercado.",
+                                          "medio":  "Infobae",
+                                          "url":  "https://www.infobae.com/economia/2026/12/17/el-banco-central-compro-dolares-por-tercer-dia-consecutivo-y-las-reservas-alcanzaron-el-nivel-mas-alto-en-la-era-milei/"
+                                      },
+                                      {
+                                          "region":  "Argentina",
+                                          "activos":  "Tipo de cambio",
+                                          "impacto":  "Neutral",
+                                          "titulo":  "El mayorista corta tres ruedas sin subas pero sigue lejos del techo de la banda",
+                                          "lectura":  "El mercado cambiario está tranquilo; útil para medir si las compras del BCRA continúan sin presionar al CCL.",
+                                          "medio":  "Ámbito",
+                                          "url":  "https://www.ambito.com/finanzas/dolar-el-mercado-cambiario-pone-prueba-la-calma-las-fuertes-compras-reservas-del-bcra-n6356811"
+                                      },
+                                      {
+                                          "region":  "Brasil",
+                                          "activos":  "EWZ, PAGS, NU",
+                                          "impacto":  "Adverso",
+                                          "titulo":  "El Banco Central de Brasil ve Selic en 13,75 % hasta agosto y recorta a la mitad el crecimiento de 2027",
+                                          "lectura":  "Tasa alta por más tiempo con menos actividad es el peor escenario para la mora de PAGS y NU; el mercado lo ignoró el jueves por el viento externo.",
+                                          "medio":  "Blog do Léo Barbosa (con datos de InfoMoney)",
+                                          "url":  "https://www.blogdoleobarbosa.com.br/2026/12/ibovespa-sobe-087-e-dolar-cai-r-5677.html"
+                                      },
+                                      {
+                                          "region":  "Brasil",
+                                          "activos":  "EWZ",
+                                          "impacto":  "Favorable",
+                                          "titulo":  "El Ibovespa sube por segundo día con petroleras y bancos, y el dólar cae a R$ 5,67",
+                                          "lectura":  "La apreciación del real explica que EWZ subiera más que el índice local.",
+                                          "medio":  "The Rio Times",
+                                          "url":  "https://www.riotimesonline.com/brazil-markets-ibovespa-real-thursday-december-17-2026"
+                                      },
+                                      {
+                                          "region":  "Global",
+                                          "activos":  "NU, EWZ, Merval, YPF",
+                                          "impacto":  "Favorable",
+                                          "titulo":  "Wall Street tiene su mejor día desde noviembre impulsado por los semiconductores",
+                                          "lectura":  "Mejora el apetito por riesgo emergente, pero es una suba concentrada en un sector; no cambia la tendencia de tasas.",
+                                          "medio":  "Portfolio Terminal",
+                                          "url":  "https://portfolio-terminal.com/markets/stock-market-close/december-17-2026"
+                                      },
+                                      {
+                                          "region":  "Global",
+                                          "activos":  "Bonos, NU, YPF",
+                                          "impacto":  "Neutral",
+                                          "titulo":  "Suben los rendimientos del Tesoro y el petróleo por ataques a buques; el BCE sube la tasa",
+                                          "lectura":  "Tasas largas más altas encarecen el capital para emergentes; el petróleo más caro compensa a favor de YPF y Petrobras.",
+                                          "medio":  "The Fed Up Report",
+                                          "url":  "https://daveweisberger.substack.com/p/the-fed-up-report-closing-recap-thursday-f53"
+                                      },
+                                      {
+                                          "region":  "Argentina",
+                                          "activos":  "Bonos, riesgo país",
+                                          "impacto":  "Favorable",
+                                          "titulo":  "El miércoles el riesgo país ya había caído 70 puntos tras el FMI y el swap",
+                                          "lectura":  "Sirve como contexto: la baja del jueves es continuación de un movimiento que empezó con la reunión Caputo-Bessent.",
+                                          "medio":  "RiesgoPaisHoy",
+                                          "url":  "https://riesgopaishoy.com/nota-cierre-riesgo-pais-16-12-2026"
+                                      }
+                                  ],
+                     "agenda":  [
+                                    {
+                                        "fecha":  "2026-12-18",
+                                        "evento":  "Pago de la distribución semestral de EWZ (US$ 0,969 por cuota)",
+                                        "activos":  "EWZ",
+                                        "por_que":  "Confirmado por el emisor; la cuota ya ajustó por ese monto el 15."
+                                    },
+                                    {
+                                        "fecha":  "2026-12-21",
+                                        "evento":  "Boletín Focus del Banco Central de Brasil (fecha estimada)",
+                                        "activos":  "EWZ, PAGS, NU",
+                                        "por_que":  "Mostrará si los economistas ajustan inflación y Selic después del Informe de Política Monetaria."
+                                    },
+                                    {
+                                        "fecha":  "2026-12-30",
+                                        "evento":  "Pago del dividendo de PagBank (US$ 0,26 por acción)",
+                                        "activos":  "PAGS",
+                                        "por_que":  "Confirmado por la empresa; la acción ya ajustó por el monto el lunes 14."
+                                    },
+                                    {
+                                        "fecha":  "2027-01-05",
+                                        "evento":  "Inicio del nuevo mandato de Lula (fecha estimada)",
+                                        "activos":  "EWZ, PAGS, NU",
+                                        "por_que":  "Desde ahí el mercado medirá si las promesas fiscales y el Presupuesto 2027 se cumplen."
+                                    },
+                                    {
+                                        "fecha":  "2027-01-09",
+                                        "evento":  "Vencimiento de Globales y Bonares, unos US$ 4.378 millones (el AL30 paga el 11 de enero según Rava)",
+                                        "activos":  "AL30D, Globales, riesgo país",
+                                        "por_que":  "Primer pago grande de 2027; las reservas récord y el swap se miden contra este pago, y una recompra podría anunciarse antes."
+                                    },
+                                    {
+                                        "fecha":  "2027-01-14",
+                                        "evento":  "IPC de diciembre del INDEC (fecha estimada)",
+                                        "activos":  "Merval, bonos, tipo de cambio",
+                                        "por_que":  "Dirá si el 1,5 % de noviembre fue una tendencia o un dato aislado."
+                                    },
+                                    {
+                                        "fecha":  "2027-01-27",
+                                        "evento":  "Reunión del Copom (26 y 27 de enero) y de la Fed (fecha estimada para la Fed)",
+                                        "activos":  "Bonos, EWZ, PAGS, NU",
+                                        "por_que":  "El mercado espera otra suba de la Fed; el Copom mostrará si sostiene 13,75 % como anticipa el Informe de Política Monetaria."
+                                    },
+                                    {
+                                        "fecha":  "2027-02-24",
+                                        "evento":  "Balance del cuarto trimestre de Nu Holdings (fecha estimada)",
+                                        "activos":  "NU",
+                                        "por_que":  "Prueba de la mora (7,3 % de atraso mayor a 90 días en el tercer trimestre, según Tikr) con una economía que se enfría."
+                                    },
+                                    {
+                                        "fecha":  "2027-02-26",
+                                        "evento":  "Balance del cuarto trimestre de PagBank (fecha estimada)",
+                                        "activos":  "PAGS",
+                                        "por_que":  "Primer control de la guía recortada y de la mora en un contexto de tasa alta prolongada."
+                                    }
+                                ],
+                     "limites":  "La tarea programada se ejecutó tarde y el informe se generó cerca de las 10:30, después de las 9:30 previstas. No hubo informe del jueves 17: este cubre las ruedas del miércoles 16 y el jueves 17, con foco en el jueves. Merval (87.880 el 16 y 91.019 el 17) y AL30D (52,95 el 17) salen de Rava citado por Examedia y RiesgoPaisHoy; no cargué el AL30D del 16 porque no tengo un cierre confirmado, por eso el tablero lo compara con el martes 15. El CCL del script ($ 1.746,7) difiere del de Ámbito y Examedia ($ 1.768) e Infobae (cerca de $ 1.750); el mayorista del script ($ 1.617,7) difiere levemente del de Infobae ($ 1.619). Las compras del BCRA de diciembre difieren: US$ 506 millones según Infobae y US$ 747 millones según Ámbito. El desembolso del FMI fue de US$ 845 millones girados sobre cerca de US$ 900 millones aprobados. El dólar en Brasil: el script usa una referencia (R$ 5,726) distinta del contado (R$ 5,677 según InfoMoney; R$ 5,6676 según Rio Times). No pude leer SpaceMoney (error 403); los datos del Informe de Política Monetaria salen de un blog que reproduce a InfoMoney, no del documento del BCB. El VIX de cierre es 20,38 en el script y Portfolio Terminal y 20,24 en el Fed Up Report. La caída del PBI del tercer trimestre mencionada por RiesgoPaisHoy no la verifiqué con el INDEC. La versión sobre un nuevo ministro de Hacienda en Brasil no tiene fuente identificada y no la incluyo como hecho. No encontré el Focus de esta semana, los niveles de los DI ni noticias propias de PAGS y NU, ni cotizaciones de esta mañana. Las fechas del Focus, la asunción de Lula, el IPC de diciembre, la reunión de la Fed y los balances no están confirmadas."
                  }
              ]
 }
